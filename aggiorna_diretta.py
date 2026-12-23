@@ -6,25 +6,36 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
-# Ora italiana (CET / CEST semplificato)
+# Ora italiana
 now_utc = datetime.now(timezone.utc)
 ora_it = now_utc + timedelta(hours=1)
 oggi_str = ora_it.strftime("%d/%m/%Y %H:%M")
 cache_bust = ora_it.strftime("%Y%m%d%H%M")
 
-# 1. Prime pagine dalla tua cartella static.brunorachiele.it/copertine/
+# 1. Prime pagine REALI in formato .webp su static.brunorachiele.it/copertine/
 COPERTINE_BASE = "https://static.brunorachiele.it/copertine/"
 GIORNALI = [
-    ("Corriere della Sera", "corriere.jpg"),
-    ("la Repubblica", "repubblica.jpg"),
-    ("Il Sole 24 Ore", "sole24ore.jpg"),
-    ("La Stampa", "lastampa.jpg"),
-    ("Il Messaggero", "messaggero.jpg"),
-    ("il Fatto Quotidiano", "fattoquotidiano.jpg"),
-    ("Il Giornale", "ilgiornale.jpg"),
-    ("Libero", "libero.jpg"),
-    ("Avvenire", "avvenire.jpg"),
-    ("La Gazzetta dello Sport", "gazzetta.jpg"),
+    ("Corriere della Sera", "corriere-della-sera.webp"),
+    ("La Repubblica", "la-repubblica.webp"),
+    ("La Stampa", "la-stampa.webp"),
+    ("Il Sole 24 Ore", "il-sole-24-ore.webp"),
+    ("Il Fatto Quotidiano", "il-fatto-quotidiano.webp"),
+    ("Il Giornale", "il-giornale.webp"),
+    ("Libero Quotidiano", "libero-quotidiano.webp"),
+    ("La Verità", "la-verita.webp"),
+    ("Il Tempo", "il-tempo.webp"),
+    ("Domani", "domani.webp"),
+    ("QN Quotidiano Nazionale", "qn-quotidiano-nazionale.webp"),
+    ("Il Secolo XIX", "il-secolo-xix.webp"),
+    ("Gazzetta del Sud", "gazzetta-del-sud.webp"),
+    ("The New York Times", "the-new-york-times.webp"),
+    ("The Washington Post", "the-washington-post.webp"),
+    ("Financial Times", "financial-times.webp"),
+    ("Le Figaro", "le-figaro.webp"),
+    ("Le Monde", "le-monde.webp"),
+    ("El País", "el-pais.webp"),
+    ("El Mundo", "el-mundo.webp"),
+    ("ABC", "abc-es.webp"),
 ]
 
 prime_pagine = [
@@ -81,7 +92,6 @@ for fonte, url in FEEDS:
     except Exception as e:
         print(f"Errore feed {fonte}: {e}")
 
-# Fallback minimo se un feed non risponde
 if not notizie:
     notizie.append({
         "fonte": "brunorachiele.it",
