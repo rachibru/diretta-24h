@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diretta 24h — brunorachiele.it</title>
+  <style>
+    :root {
+      --bg-dark: #06101f;
+      --bg-panel: #0d1d36;
+      --accent: #e11d48;
+      --blue: #2563eb;
+      --gold: #f59e0b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #102a52 0%, var(--bg-dark) 55%);
+      color: var(--text);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* TOP BAR */
+    header {
+      height: 68px;
+      padding: 0 28px;
+      background: rgba(6, 16, 31, 0.92);
+      border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      height: 36px;
+      object-fit: contain;
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      padding: 5px 11px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fff;
+      animation: pulse 1.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .section-tag {
+      background: rgba(37, 99, 235, 0.25);
+      border: 1px solid rgba(96, 165, 250, 0.45);
+      color: #bfdbfe;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    #clock {
+      font-variant-numeric: tabular-nums;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    /* STAGE */
+    main {
+      flex: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 36px;
+      overflow: hidden;
+    }
+
+    .slide {
+      width: 100%;
+      max-width: 1180px;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .slide.active { display: flex; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* INTRO */
+    .intro-box {
+      text-align: center;
+    }
+
+    .intro-box img {
+      max-height: 92px;
+      margin-bottom: 24px;
+    }
+
+    .intro-box h1 {
+      font-size: clamp(28px, 4vw, 48px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .intro-box p {
+      font-size: 18px;
+      color: var(--muted);
+    }
+
+    /* PRIME PAGINE */
+    .paper-layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+      height: 100%;
+    }
+
+    .paper-frame {
+      height: 92%;
+      max-height: 520px;
+      background: #fff;
+      padding: 8px;
+      border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .paper-frame img {
+      max-height: 100%;
+      max-width: 100%;
+      border-radius: 4px;
+      object-fit: contain;
+    }
+
+    .paper-info {
+      max-width: 380px;
+    }
+
+    .paper-info .kicker {
+      color: var(--gold);
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      margin-bottom: 10px;
+    }
+
+    .paper-info h2 {
+      font-size: clamp(28px, 3.5vw, 42px);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .paper-info p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* METEO */
+    .meteo-header {
+      margin-bottom: 22px;
+    }
+
+    .meteo-header h2 {
+      font-size: clamp(26px, 3vw, 38px);
+      font-weight: 900;
+    }
+
+    .meteo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+    }
+
+    .meteo-card {
+      background: rgba(13, 29, 54, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .meteo-city {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #e2e8f0;
+    }
+
+    .meteo-icon {
+      font-size: 38px;
+      margin: 6px 0;
+    }
+
+    .meteo-temp {
+      font-size: 32px;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .meteo-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* NOTIZIA */
+    .news-card {
+      background: rgba(13, 29, 54, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 6px solid var(--accent);
+      border-radius: 16px;
+      padding: 36px 42px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .source-pill {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+
+    .news-card h2 {
+      font-size: clamp(26px, 3.6vw, 44px);
+      font-weight: 900;
+      line-height: 1.18;
+      margin-bottom: 18px;
+    }
+
+    .news-card p {
+      font-size: clamp(16px, 1.8vw, 21px);
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+
+    /* PROGRESS BAR */
+    .progress-wrap {
+      height: 4px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      flex-shrink: 0;
+    }
+
+    #progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--blue), var(--accent));
+      transition: width linear;
+    }
+
+    /* TICKER */
+    footer {
+      height: 46px;
+      background: #020813;
+      border-top: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .ticker-label {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 900;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      padding: 0 18px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      text-transform: uppercase;
+      flex-shrink: 0;
+      z-index: 2;
+    }
+
+    .ticker-track {
+      flex: 1;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    #ticker-text {
+      display: inline-block;
+      padding-left: 100%;
+      font-size: 15px;
+      font-weight: 600;
+      color: #e2e8f0;
+      animation: scroll 48s linear infinite;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    @media (max-width: 720px) {
+      .paper-layout { flex-direction: column; gap: 16px; }
+      .paper-frame { height: 62%; }
+      .paper-info { text-align: center; }
+      .news-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="https://static.brunorachiele.it/logo.png" alt="brunorachiele.it" />
+      <span class="live-badge"><span class="live-dot"></span> IN DIRETTA</span>
+    </div>
+    <div class="header-right">
+      <span class="section-tag" id="section-label">CARICAMENTO</span>
+      <span id="clock">--:--:--</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="slide active" id="slide-intro">
+      <div class="intro-box">
+        <img src="https://static.brunorachiele.it/logo.png" alt="brunorachiele.it" />
+        <h1>Diretta 24h • News, Prime Pagine e Meteo</h1>
+        <p id="updated-label">Aggiornamento automatico in corso...</p>
+      </div>
+    </section>
+
+    <!-- PRIME PAGINE -->
+    <section class="slide" id="slide-paper">
+      <div class="paper-layout">
+        <div class="paper-frame">
+          <img id="paper-img" src="" alt="Prima pagina" />
+        </div>
+        <div class="paper-info">
+          <div class="kicker">Rassegna Stampa del Giorno</div>
+          <h2 id="paper-title">Testata</h2>
+          <p id="paper-sub">Le prime pagine dei principali quotidiani italiani aggiornate ogni mattina.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- METEO -->
+    <section class="slide" id="slide-meteo">
+      <div class="meteo-header">
+        <h2>Meteo Italia in tempo reale</h2>
+      </div>
+      <div class="meteo-grid" id="meteo-grid"></div>
+    </section>
+
+    <!-- NOTIZIA -->
+    <section class="slide" id="slide-news">
+      <div class="news-card">
+        <span class="source-pill" id="news-source">FONTE</span>
+        <h2 id="news-title">Titolo notizia</h2>
+        <p id="news-summary">Riassunto della notizia...</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="progress-wrap"><div id="progress-bar"></div></div>
+
+  <footer>
+    <div class="ticker-label">Ultime Notizie</div>
+    <div class="ticker-track">
+      <span id="ticker-text">brunorachiele.it — Diretta 24h automatica con prime pagine, meteo e notizie del giorno...</span>
+    </div>
+  </footer>
+
+  <script>
+    const CITTA_METEO = [
+      { nome: "Milano", lat: 45.4642, lon: 9.1900 },
+      { nome: "Torino", lat: 45.0703, lon: 7.6869 },
+      { nome: "Venezia", lat: 45.4408, lon: 12.3155 },
+      { nome: "Roma", lat: 41.9028, lon: 12.4964 },
+      { nome: "Napoli", lat: 40.8518, lon: 14.2681 },
+      { nome: "Palermo", lat: 38.1157, lon: 13.3615 }
+    ];
+
+    let datiDiretta = { aggiornato: "", prime_pagine: [], notizie: [] };
+    let datiMeteo = [];
+    let coda = [];
+    let indice = 0;
+
+    function aggiornaOrologio() {
+      const ora = new Date();
+      document.getElementById("clock").textContent = ora.toLocaleTimeString("it-IT", {
+        timeZone: "Europe/Rome",
+        hour12: false
+      });
+    }
+    setInterval(aggiornaOrologio, 1000);
+    aggiornaOrologio();
+
+    function meteoIcona(code) {
+      if (code === 0) return ["☀️", "Sereno"];
+      if (code <= 2) return ["🌤️", "Poco nuvoloso"];
+      if (code === 3) return ["☁️", "Nuvoloso"];
+      if (code <= 48) return ["🌫️", "Nebbia"];
+      if (code <= 67) return ["🌧️", "Pioggia"];
+      if (code <= 77) return ["❄️", "Neve"];
+      if (code <= 82) return ["🌦️", "Rovesci"];
+      return ["⛈️", "Temporale"];
+    }
+
+    async function caricaMeteo() {
+      try {
+        const risultati = await Promise.all(
+          CITTA_METEO.map(async (c) => {
+            const url = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,weather_code&timezone=Europe%2FRome`;
+            const res = await fetch(url);
+            const json = await res.json();
+            const temp = Math.round(json.current.temperature_2m);
+            const [icona, desc] = meteoIcona(json.current.weather_code);
+            return { nome: c.nome, temp, icona, desc };
+          })
+        );
+        datiMeteo = risultati;
+        renderMeteo();
+      } catch (e) {
+        console.warn("Errore meteo:", e);
+      }
+    }
+
+    function renderMeteo() {
+      const grid = document.getElementById("meteo-grid");
+      grid.innerHTML = datiMeteo.map(c => `
+        <div class="meteo-card">
+          <div class="meteo-city">${c.nome}</div>
+          <div class="meteo-icon">${c.icona}</div>
+          <div class="meteo-temp">${c.temp}°C</div>
+          <div class="meteo-desc">${c.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    async function caricaDati() {
+      try {
+        const res = await fetch(`./data/diretta.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("JSON non trovato");
+        datiDiretta = await res.json();
+        document.getElementById("updated-label").textContent =
+          `Ultimo aggiornamento: ${datiDiretta.aggiornato}`;
+
+        const ticker = datiDiretta.notizie
+          .map(n => `• [${n.fonte}] ${n.titolo}`)
+          .join("    ");
+        if (ticker) document.getElementById("ticker-text").textContent = ticker + "    ";
+        costruisciCoda();
+      } catch (e) {
+        console.warn("In attesa di data/diretta.json:", e);
+      }
+    }
+
+    function costruisciCoda() {
+      const oraRoma = Number(new Date().toLocaleString("it-IT", {
+        timeZone: "Europe/Rome",
+        hour: "2-digit",
+        hour12: false
+      }));
+      const eMattina = oraRoma >= 6 && oraRoma < 11;
+
+      coda = [];
+      coda.push({ tipo: "intro", durata: 5000, label: "APERTURA" });
+
+      if (datiDiretta.prime_pagine.length) {
+        const maxPagine = eMattina ? datiDiretta.prime_pagine.length : 4;
+        datiDiretta.prime_pagine.slice(0, maxPagine).forEach(p => {
+          coda.push({ tipo: "paper", durata: 7000, label: "PRIME PAGINE", data: p });
+        });
+      }
+
+      if (datiMeteo.length) {
+        coda.push({ tipo: "meteo", durata: eMattina ? 14000 : 10000, label: "METEO ITALIA" });
+      }
+
+      datiDiretta.notizie.forEach(n => {
+        coda.push({ tipo: "news", durata: 11000, label: "NOTIZIE DEL GIORNO", data: n });
+      });
+
+      if (indice >= coda.length) indice = 0;
+    }
+
+    function mostraSlide(id) {
+      document.querySelectorAll(".slide").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+
+    function avviaBarra(durata) {
+      const bar = document.getElementById("progress-bar");
+      bar.style.transition = "none";
+      bar.style.width = "0%";
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          bar.style.transition = `width ${durata}ms linear`;
+          bar.style.width = "100%";
+        });
+      });
+    }
+
+    function prossima() {
+      if (!coda.length) {
+        setTimeout(prossima, 2000);
+        return;
+      }
+      const item = coda[indice];
+      indice = (indice + 1) % coda.length;
+
+      document.getElementById("section-label").textContent = item.label;
+
+      if (item.tipo === "intro") {
+        mostraSlide("slide-intro");
+      } else if (item.tipo === "paper") {
+        document.getElementById("paper-img").src = item.data.url;
+        document.getElementById("paper-title").textContent = item.data.testata;
+        mostraSlide("slide-paper");
+      } else if (item.tipo === "meteo") {
+        mostraSlide("slide-meteo");
+      } else if (item.tipo === "news") {
+        document.getElementById("news-source").textContent = item.data.fonte;
+        document.getElementById("news-title").textContent = item.data.titolo;
+        document.getElementById("news-summary").textContent = item.data.riassunto || "";
+        mostraSlide("slide-news");
+      }
+
+      avviaBarra(item.durata);
+      setTimeout(prossima, item.durata);
+    }
+
+    (async function init() {
+      await Promise.all([caricaMeteo(), caricaDati()]);
+      costruisciCoda();
+      prossima();
+      // Ricarica notizie ogni 5 minuti e meteo ogni 30 minuti
+      setInterval(caricaDati, 5 * 60 * 1000);
+      setInterval(caricaMeteo, 30 * 60 * 1000);
+    })();
+  </script>
+</body>
+</html>
