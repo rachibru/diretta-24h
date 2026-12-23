@@ -356,17 +356,31 @@
       }
     });
 
+    function scegliVoceNaturale() {
+      if (!("speechSynthesis" in window)) return null;
+      const voci = window.speechSynthesis.getVoices() || [];
+      const preferite = ["Google italiano", "Isabella", "Elsa", "Diego", "Federica", "Alice", "Luca"];
+      for (const nome of preferite) {
+        const v = voci.find(x => x.lang && x.lang.startsWith("it") && x.name.includes(nome));
+        if (v) return v;
+      }
+      return voci.find(x => x.lang && x.lang.startsWith("it")) || null;
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => { scegliVoceNaturale(); };
+    }
+
     function leggiTesto(testo, onFine) {
       if (!audioAttivo || !("speechSynthesis" in window)) return false;
       try {
         window.speechSynthesis.cancel();
         const msg = new SpeechSynthesisUtterance(testo);
         msg.lang = "it-IT";
-        msg.rate = 1.0;
+        msg.rate = 0.96;
         msg.pitch = 1.0;
-        const voci = window.speechSynthesis.getVoices();
-        const voceIt = voci.find(v => v.lang && v.lang.startsWith("it"));
-        if (voceIt) msg.voice = voceIt;
+        const voce = scegliVoceNaturale();
+        if (voce) msg.voice = voce;
         msg.onend = () => { if (onFine) onFine(); };
         msg.onerror = () => { if (onFine) onFine(); };
         window.speechSynthesis.speak(msg);
@@ -482,12 +496,9 @@
       document.getElementById("intro-title").textContent = pal.titolo;
 
       coda = [];
-      coda.push({ tipo: "intro", durata: 5000, label: "APERTURA" });
+      coda.push({ tipo: "intro", durata: 6000, label: "APERTURA" });
 
-      if (pal.soloIntro) {
-        indice = 0;
-        return;
-      }
+      if (pal.soloIntro) { indice = 0; return; }
       if (pal.soloMeteo && datiMeteo.length) {
         coda.push({ tipo: "meteo", durata: 15000, label: "METEO ITALIA" });
         indice = 0;
@@ -514,13 +525,30 @@
       document.getElementById(id).classList.add("active");
     }
 
-    function avviaBarra(durata) {
+    function calcolaSlideLive() {
+      if (!coda.length) return { idx: 0, rimanente: 5000 };
+      const durataTotale = coda.reduce((acc, el) => acc + el.durata, 0);
+      const posizioneMs = Date.now() % durataTotale;
+
+      let accumulo = 0;
+      for (let i = 0; i < coda.length; i++) {
+        const fine = accumulo + coda[i].durata;
+        if (posizioneMs < fine) {
+          return { idx: i, rimanente: Math.max(1500, fine - posizioneMs) };
+        }
+        accumulo = fine;
+      }
+      return { idx: 0, rimanente: coda[0].durata };
+    }
+
+    function avviaBarraDa(rimanente, totale) {
       const bar = document.getElementById("progress-bar");
+      const percIniziale = Math.max(0, Math.min(100, ((totale - rimanente) / totale) * 100));
       bar.style.transition = "none";
-      bar.style.width = "0%";
+      bar.style.width = percIniziale + "%";
       requestAnimationFrame(() => {
         requestAnimationFrame(() => {
-          bar.style.transition = `width ${durata}ms linear`;
+          bar.style.transition = `width ${rimanente}ms linear`;
           bar.style.width = "100%";
         });
       });
@@ -569,55 +597,50 @@
       } catch (e) { clearTimeout(safety); chiudi(); }
     }
 
-    function prossima() {
+    function prossima(primoAvvio = false) {
       clearTimeout(timerSlide);
-      if (!coda.length) { timerSlide = setTimeout(prossima, 2000); return; }
+      if (!coda.length) { timerSlide = setTimeout(() => prossima(true), 1500); return; }
 
       if (VAST_TAG_URL && Date.now() - ultimoSpot >= INTERVALLO_SPOT_MS) {
         if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-        avviaSpotVideo(prossima);
+        avviaSpotVideo(() => prossima(false));
         return;
       }
 
+      let item, durataAttuale;
+      if (primoAvvio) {
+        const live = calcolaSlideLive();
+        indice = (live.idx + 1) % coda.length;
+        item = coda[live.idx];
+        durataAttuale = live.rimanente;
+      } else {
+        item = coda[indice];
+        indice = (indice + 1) % coda.length;
+        durataAttuale = item.durata;
+      }
+
       const pal = getPalinsesto();
-      const item = coda[indice];
-      indice = (indice + 1) % coda.length;
       document.getElementById("section-label").textContent = item.label;
 
       if (item.tipo === "intro") {
         mostraSlide("slide-intro");
         if (pal.voce && audioAttivo && pal.soloIntro) {
-          avviaBarra(12000);
-          const partito = leggiTesto(
-            "Gentili telespettatori, benvenuti. Tra pochi minuti inizia l'Edizione della Sera di brunorachiele punto it.",
-            () => { timerSlide = setTimeout(prossima, 1500); }
-          );
-          if (partito) return;
+          leggiTesto("Gentili telespettatori, benvenuti. Tra pochi minuti inizia l'Edizione della Sera di brunorachiele punto it.");
         }
       } else if (item.tipo === "paper") {
         const img = document.getElementById("paper-img");
-        img.onerror = () => { prossima(); };
+        img.onerror = () => { prossima(false); };
         img.src = item.data.url;
         document.getElementById("paper-title").textContent = item.data.testata;
         mostraSlide("slide-paper");
         if (pal.voce && audioAttivo) {
-          avviaBarra(10000);
-          const partito = leggiTesto(
-            `In edicola oggi: prima pagina di ${item.data.testata}.`,
-            () => { timerSlide = setTimeout(prossima, 1200); }
-          );
-          if (partito) return;
+          leggiTesto(`In edicola oggi: prima pagina di ${item.data.testata}.`);
         }
       } else if (item.tipo === "meteo") {
         mostraSlide("slide-meteo");
         if (pal.voce && audioAttivo && datiMeteo.length) {
           const sintesi = datiMeteo.map(c => `${c.nome}, ${c.temp} gradi, ${c.desc}`).join(". ");
-          avviaBarra(18000);
-          const partito = leggiTesto(
-            `Meteo Italia in tempo reale. ${sintesi}.`,
-            () => { timerSlide = setTimeout(prossima, 1200); }
-          );
-          if (partito) return;
+          leggiTesto(`Meteo Italia in tempo reale. ${sintesi}.`);
         }
       } else if (item.tipo === "news") {
         document.getElementById("news-source").textContent = item.data.fonte;
@@ -625,23 +648,18 @@
         document.getElementById("news-summary").textContent = item.data.riassunto || "";
         mostraSlide("slide-news");
         if (pal.voce && audioAttivo) {
-          const testo = `${item.data.fonte}. ${item.data.titolo}. ${item.data.riassunto || ""}`;
-          avviaBarra(16000);
-          const partito = leggiTesto(testo, () => {
-            timerSlide = setTimeout(prossima, 800);
-          });
-          if (partito) return;
+          leggiTesto(`${item.data.fonte}. ${item.data.titolo}. ${item.data.riassunto || ""}`);
         }
       }
 
-      avviaBarra(item.durata);
-      timerSlide = setTimeout(prossima, item.durata);
+      avviaBarraDa(durataAttuale, item.durata);
+      timerSlide = setTimeout(() => prossima(false), durataAttuale);
     }
 
     (async function init() {
       await Promise.all([caricaMeteo(), caricaDati()]);
       costruisciCoda();
-      prossima();
+      prossima(true);
       setInterval(caricaDati, 5 * 60 * 1000);
       setInterval(caricaMeteo, 30 * 60 * 1000);
       setInterval(costruisciCoda, 60 * 1000);
