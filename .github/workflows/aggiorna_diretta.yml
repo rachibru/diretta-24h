@@ -1,8 +1,6 @@
 name: Aggiorna Diretta 24h
 
 on:
-  schedule:
-    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
