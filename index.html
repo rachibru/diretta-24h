@@ -259,22 +259,12 @@
       }
       .brand { gap: 8px; }
       .brand img { height: 26px; }
-      .live-badge {
-        font-size: 10px;
-        padding: 4px 8px;
-      }
+      .live-badge { font-size: 10px; padding: 4px 8px; }
       .header-right { gap: 8px; }
       .program-tag,
-      .section-tag {
-        display: none !important;
-      }
-      #audio-toggle {
-        font-size: 11px;
-        padding: 4px 8px;
-      }
-      #clock {
-        font-size: 15px;
-      }
+      .section-tag { display: none !important; }
+      #audio-toggle { font-size: 11px; padding: 4px 8px; }
+      #clock { font-size: 15px; }
       main { padding: 12px; }
       .paper-layout { flex-direction: column; gap: 12px; }
       .paper-frame { height: 60%; min-width: 160px; max-height: 240px; }
@@ -387,6 +377,7 @@
     let indice = 0;
     let timerSlide = null;
     let audioAttivo = false;
+    let annuncioIntroFatto = false;
     let adsLoader, adsManager, adDisplayContainer;
 
     function scegliVoceNaturale() {
@@ -677,8 +668,17 @@
 
       if (item.tipo === "intro") {
         mostraSlide("slide-intro");
-        if (pal.voce && audioAttivo && pal.soloIntro) {
-          leggiTesto("Gentili telespettatori, benvenuti. Tra pochi minuti inizia l'Edizione della Sera di brunorachiele punto it.");
+        if (pal.soloIntro) {
+          // Resta fermo sulla schermata senza ripetere l'annuncio in loop
+          if (pal.voce && audioAttivo && !annuncioIntroFatto) {
+            annuncioIntroFatto = true;
+            leggiTesto("Gentili telespettatori, benvenuti. Tra pochi minuti inizia l'Edizione della Sera di brunorachiele punto it.");
+          }
+          document.getElementById("updated-label").textContent = "In diretta alle 20:00 • Restate collegati";
+          timerSlide = setTimeout(() => prossima(false), 5000);
+          return;
+        } else {
+          annuncioIntroFatto = false;
         }
       } else if (item.tipo === "paper") {
         const img = document.getElementById("paper-img");
