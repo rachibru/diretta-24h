@@ -1,0 +1,103 @@
+import json
+import os
+import re
+import html
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+
+# Ora italiana (CET / CEST semplificato)
+now_utc = datetime.now(timezone.utc)
+ora_it = now_utc + timedelta(hours=1)
+oggi_str = ora_it.strftime("%d/%m/%Y %H:%M")
+cache_bust = ora_it.strftime("%Y%m%d%H%M")
+
+# 1. Prime pagine dalla tua cartella static.brunorachiele.it/copertine/
+COPERTINE_BASE = "https://static.brunorachiele.it/copertine/"
+GIORNALI = [
+    ("Corriere della Sera", "corriere.jpg"),
+    ("la Repubblica", "repubblica.jpg"),
+    ("Il Sole 24 Ore", "sole24ore.jpg"),
+    ("La Stampa", "lastampa.jpg"),
+    ("Il Messaggero", "messaggero.jpg"),
+    ("il Fatto Quotidiano", "fattoquotidiano.jpg"),
+    ("Il Giornale", "ilgiornale.jpg"),
+    ("Libero", "libero.jpg"),
+    ("Avvenire", "avvenire.jpg"),
+    ("La Gazzetta dello Sport", "gazzetta.jpg"),
+]
+
+prime_pagine = [
+    {
+        "testata": nome,
+        "url": f"{COPERTINE_BASE}{file}?v={cache_bust}"
+    }
+    for nome, file in GIORNALI
+]
+
+# 2. Feed RSS notizie del giorno + brunorachiele.it
+FEEDS = [
+    ("ANSA", "https://www.ansa.it/sito/ansait_rss.xml"),
+    ("Sky TG24", "https://tg24.sky.it/rss/tg24_economia.xml"),
+    ("Il Sole 24 Ore", "https://www.ilsole24ore.com/rss/italia--attualita.xml"),
+    ("la Repubblica", "https://www.repubblica.it/rss/homepage/rss2.0.xml"),
+    ("Corriere della Sera", "https://xml2.corriereobjects.it/rss/homepage.xml"),
+    ("brunorachiele.it", "https://www.brunorachiele.it/feeds/posts/default?alt=rss"),
+]
+
+def clean_text(raw):
+    if not raw:
+        return ""
+    text = html.unescape(raw)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+notizie = []
+for fonte, url in FEEDS:
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; Diretta24hBot/1.0)"}
+        )
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            xml_data = resp.read()
+        root = ET.fromstring(xml_data)
+        items = root.findall(".//item")[:4]
+        for item in items:
+            titolo = clean_text(item.findtext("title"))
+            descrizione = clean_text(item.findtext("description"))
+            link = clean_text(item.findtext("link"))
+            if not titolo:
+                continue
+            if len(descrizione) > 220:
+                descrizione = descrizione[:217].rsplit(" ", 1)[0] + "..."
+            notizie.append({
+                "fonte": fonte,
+                "titolo": titolo,
+                "riassunto": descrizione,
+                "link": link
+            })
+    except Exception as e:
+        print(f"Errore feed {fonte}: {e}")
+
+# Fallback minimo se un feed non risponde
+if not notizie:
+    notizie.append({
+        "fonte": "brunorachiele.it",
+        "titolo": "Segui tutti gli aggiornamenti in diretta su brunorachiele.it",
+        "riassunto": "Rassegna stampa, meteo e notizie del giorno in continuo aggiornamento.",
+        "link": "https://www.brunorachiele.it/"
+    })
+
+payload = {
+    "aggiornato": oggi_str,
+    "prime_pagine": prime_pagine,
+    "notizie": notizie
+}
+
+os.makedirs("data", exist_ok=True)
+with open("data/diretta.json", "w", encoding="utf-8") as f:
+    json.dump(payload, f, ensure_ascii=False, indent=2)
+
+print(f"Salvato data/diretta.json con {len(notizie)} notizie e {len(prime_pagine)} prime pagine.")
