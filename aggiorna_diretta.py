@@ -12,7 +12,7 @@ ora_it = now_utc + timedelta(hours=1)
 oggi_str = ora_it.strftime("%d/%m/%Y %H:%M")
 cache_bust = ora_it.strftime("%Y%m%d%H%M")
 
-# 1. Prime pagine REALI in formato .webp su static.brunorachiele.it/copertine/
+# 1. Prime pagine reali in formato .webp su static.brunorachiele.it/copertine/
 COPERTINE_BASE = "https://static.brunorachiele.it/copertine/"
 GIORNALI = [
     ("Corriere della Sera", "corriere-della-sera.webp"),
@@ -39,20 +39,19 @@ GIORNALI = [
 ]
 
 prime_pagine = [
-    {
-        "testata": nome,
-        "url": f"{COPERTINE_BASE}{file}?v={cache_bust}"
-    }
+    {"testata": nome, "url": f"{COPERTINE_BASE}{file}?v={cache_bust}"}
     for nome, file in GIORNALI
 ]
 
 # 2. Feed RSS notizie del giorno + brunorachiele.it
 FEEDS = [
-    ("ANSA", "https://www.ansa.it/sito/ansait_rss.xml"),
-    ("Sky TG24", "https://tg24.sky.it/rss/tg24_economia.xml"),
-    ("Il Sole 24 Ore", "https://www.ilsole24ore.com/rss/italia--attualita.xml"),
-    ("la Repubblica", "https://www.repubblica.it/rss/homepage/rss2.0.xml"),
+    ("ANSA", "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"),
     ("Corriere della Sera", "https://xml2.corriereobjects.it/rss/homepage.xml"),
+    ("La Repubblica", "https://www.repubblica.it/rss/homepage/rss2.0.xml"),
+    ("Il Sole 24 Ore", "https://www.ilsole24ore.com/rss/italia.xml"),
+    ("La Stampa", "https://www.lastampa.it/rss/copertina.xml"),
+    ("Il Fatto Quotidiano", "https://www.ilfattoquotidiano.it/feed/"),
+    ("Sky TG24", "https://tg24.sky.it/rss/tg24.xml"),
     ("brunorachiele.it", "https://www.brunorachiele.it/feeds/posts/default?alt=rss"),
 ]
 
@@ -61,8 +60,7 @@ def clean_text(raw):
         return ""
     text = html.unescape(raw)
     text = re.sub(r"<[^>]+>", " ", text)
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
+    return re.sub(r"\s+", " ", text).strip()
 
 notizie = []
 for fonte, url in FEEDS:
@@ -74,12 +72,11 @@ for fonte, url in FEEDS:
         with urllib.request.urlopen(req, timeout=12) as resp:
             xml_data = resp.read()
         root = ET.fromstring(xml_data)
-        items = root.findall(".//item")[:4]
-        for item in items:
+        for item in root.findall(".//item")[:4]:
             titolo = clean_text(item.findtext("title"))
             descrizione = clean_text(item.findtext("description"))
             link = clean_text(item.findtext("link"))
-            if not titolo:
+            if not titolo or len(titolo) < 12:
                 continue
             if len(descrizione) > 220:
                 descrizione = descrizione[:217].rsplit(" ", 1)[0] + "..."
