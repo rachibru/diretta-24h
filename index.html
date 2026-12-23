@@ -28,7 +28,6 @@
       flex-direction: column;
     }
 
-    /* TOP BAR */
     header {
       height: 68px;
       padding: 0 24px;
@@ -40,16 +39,8 @@
       flex-shrink: 0;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand img {
-      height: 36px;
-      object-fit: contain;
-    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { height: 36px; object-fit: contain; }
 
     .live-badge {
       display: inline-flex;
@@ -78,23 +69,8 @@
       50% { opacity: 0.35; transform: scale(0.8); }
     }
 
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .program-tag {
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      display: none;
-    }
-
+    .header-right { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 600; }
+    .program-tag { color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; display: none; }
     .section-tag {
       background: rgba(37, 99, 235, 0.25);
       border: 1px solid rgba(96, 165, 250, 0.45);
@@ -105,15 +81,23 @@
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
-
-    #clock {
-      font-variant-numeric: tabular-nums;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
+    #audio-toggle {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #fff;
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      transition: background 0.2s;
     }
+    #audio-toggle.on {
+      background: #16a34a;
+      border-color: #22c55e;
+    }
+    #clock { font-variant-numeric: tabular-nums; font-size: 20px; font-weight: 800; letter-spacing: 0.04em; }
 
-    /* STAGE */
     main {
       flex: 1;
       position: relative;
@@ -133,7 +117,6 @@
       justify-content: center;
       animation: fadeIn 0.6s ease;
     }
-
     .slide.active { display: flex; }
 
     @keyframes fadeIn {
@@ -141,34 +124,13 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* INTRO */
     .intro-box { text-align: center; }
     .intro-box img { max-height: 86px; margin-bottom: 20px; }
-    .intro-box .kicker {
-      color: var(--gold);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      font-size: 14px;
-      margin-bottom: 8px;
-    }
-    .intro-box h1 {
-      font-size: clamp(26px, 4vw, 46px);
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
+    .intro-box .kicker { color: var(--gold); font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; font-size: 14px; margin-bottom: 8px; }
+    .intro-box h1 { font-size: clamp(26px, 4vw, 46px); font-weight: 900; letter-spacing: -0.02em; margin-bottom: 10px; }
     .intro-box p { font-size: 17px; color: var(--muted); }
 
-    /* PRIME PAGINE */
-    .paper-layout {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 36px;
-      height: 100%;
-    }
-
+    .paper-layout { display: flex; align-items: center; justify-content: center; gap: 36px; height: 100%; }
     .paper-frame {
       height: 92%;
       max-height: 490px;
@@ -181,39 +143,15 @@
       align-items: center;
       justify-content: center;
     }
-
-    .paper-frame img {
-      max-height: 100%;
-      max-width: 100%;
-      border-radius: 4px;
-      object-fit: contain;
-    }
-
+    .paper-frame img { max-height: 100%; max-width: 100%; border-radius: 4px; object-fit: contain; }
     .paper-info { max-width: 380px; }
-    .paper-info .kicker {
-      color: var(--gold);
-      font-weight: 800;
-      text-transform: uppercase;
-      font-size: 13px;
-      letter-spacing: 0.1em;
-      margin-bottom: 10px;
-    }
-    .paper-info h2 {
-      font-size: clamp(28px, 3.5vw, 42px);
-      font-weight: 900;
-      line-height: 1.1;
-      margin-bottom: 14px;
-    }
+    .paper-info .kicker { color: var(--gold); font-weight: 800; text-transform: uppercase; font-size: 13px; letter-spacing: 0.1em; margin-bottom: 10px; }
+    .paper-info h2 { font-size: clamp(28px, 3.5vw, 42px); font-weight: 900; line-height: 1.1; margin-bottom: 14px; }
     .paper-info p { color: var(--muted); font-size: 16px; }
 
-    /* METEO */
     .meteo-header { margin-bottom: 22px; }
     .meteo-header h2 { font-size: clamp(26px, 3vw, 38px); font-weight: 900; }
-    .meteo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 16px;
-    }
+    .meteo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; }
     .meteo-card {
       background: rgba(13, 29, 54, 0.85);
       border: 1px solid rgba(255, 255, 255, 0.1);
@@ -226,7 +164,6 @@
     .meteo-temp { font-size: 32px; font-weight: 900; color: #fff; }
     .meteo-desc { font-size: 13px; color: var(--muted); margin-top: 4px; }
 
-    /* NOTIZIA */
     .news-card {
       background: rgba(13, 29, 54, 0.82);
       border: 1px solid rgba(255, 255, 255, 0.1);
@@ -247,33 +184,12 @@
       border-radius: 6px;
       margin-bottom: 18px;
     }
-    .news-card h2 {
-      font-size: clamp(24px, 3.4vw, 42px);
-      font-weight: 900;
-      line-height: 1.18;
-      margin-bottom: 16px;
-    }
-    .news-card p {
-      font-size: clamp(16px, 1.8vw, 20px);
-      line-height: 1.5;
-      color: #cbd5e1;
-    }
+    .news-card h2 { font-size: clamp(24px, 3.4vw, 42px); font-weight: 900; line-height: 1.18; margin-bottom: 16px; }
+    .news-card p { font-size: clamp(16px, 1.8vw, 20px); line-height: 1.5; color: #cbd5e1; }
 
-    /* PROGRESS BAR */
-    .progress-wrap {
-      height: 4px;
-      width: 100%;
-      background: rgba(255, 255, 255, 0.08);
-      flex-shrink: 0;
-    }
-    #progress-bar {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--blue), var(--accent));
-      transition: width linear;
-    }
+    .progress-wrap { height: 4px; width: 100%; background: rgba(255, 255, 255, 0.08); flex-shrink: 0; }
+    #progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--blue), var(--accent)); transition: width linear; }
 
-    /* TICKER LENTO E LEGGIBILE */
     footer {
       height: 46px;
       background: #020813;
@@ -297,12 +213,7 @@
       flex-shrink: 0;
       z-index: 2;
     }
-    .ticker-track {
-      flex: 1;
-      overflow: hidden;
-      white-space: nowrap;
-      position: relative;
-    }
+    .ticker-track { flex: 1; overflow: hidden; white-space: nowrap; position: relative; }
     #ticker-text {
       display: inline-block;
       padding-left: 100%;
@@ -312,15 +223,12 @@
       will-change: transform;
       animation: scroll 110s linear infinite;
     }
-    footer:hover #ticker-text {
-      animation-play-state: paused;
-    }
+    footer:hover #ticker-text { animation-play-state: paused; }
     @keyframes scroll {
       0% { transform: translateX(0); }
       100% { transform: translateX(-100%); }
     }
 
-    /* AD OVERLAY (OGNI 5 MINUTI) */
     #ad-overlay {
       position: fixed;
       inset: 0;
@@ -333,28 +241,11 @@
       padding: 20px;
     }
     #ad-overlay.active { display: flex; }
-    .ad-label-top {
-      color: #94a3b8;
-      font-size: 12px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-      font-weight: 700;
-    }
-    #ad-container {
-      width: 100%;
-      max-width: 960px;
-      aspect-ratio: 16 / 9;
-      position: relative;
-      background: #000;
-      border-radius: 10px;
-      overflow: hidden;
-    }
+    .ad-label-top { color: #94a3b8; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; font-weight: 700; }
+    #ad-container { width: 100%; max-width: 960px; aspect-ratio: 16 / 9; position: relative; background: #000; border-radius: 10px; overflow: hidden; }
     #ad-content-video { width: 100%; height: 100%; }
 
-    @media (min-width: 900px) {
-      .program-tag { display: inline-block; }
-    }
+    @media (min-width: 900px) { .program-tag { display: inline-block; } }
     @media (max-width: 720px) {
       .paper-layout { flex-direction: column; gap: 16px; }
       .paper-frame { height: 58%; min-width: 180px; }
@@ -370,8 +261,9 @@
       <span class="live-badge"><span class="live-dot"></span> IN DIRETTA</span>
     </div>
     <div class="header-right">
-      <span class="program-tag" id="program-label">EDIZIONE GIORNO</span>
+      <span class="program-tag" id="program-label">DIRETTA 24H</span>
       <span class="section-tag" id="section-label">APERTURA</span>
+      <button id="audio-toggle">🔇 Attiva Voce</button>
       <span id="clock">--:--:--</span>
     </div>
   </header>
@@ -434,7 +326,7 @@
   <script>
     // INCOLLA QUI IL TUO TAG VAST DI GOOGLE AD MANAGER QUANDO SARÀ ATTIVO
     const VAST_TAG_URL = "";
-    const INTERVALLO_SPOT_MS = 5 * 60 * 1000; // Ogni 5 minuti esatti
+    const INTERVALLO_SPOT_MS = 5 * 60 * 1000; // Ogni 5 minuti
     let ultimoSpot = Date.now();
 
     const CITTA_METEO = [
@@ -451,27 +343,69 @@
     let coda = [];
     let indice = 0;
     let timerSlide = null;
+    let audioAttivo = false;
     let adsLoader, adsManager, adDisplayContainer;
 
+    const btnAudio = document.getElementById("audio-toggle");
+    btnAudio.addEventListener("click", () => {
+      audioAttivo = !audioAttivo;
+      btnAudio.textContent = audioAttivo ? "🔊 Voce ON" : "🔇 Attiva Voce";
+      btnAudio.classList.toggle("on", audioAttivo);
+      if (!audioAttivo && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    });
+
+    function leggiTesto(testo, onFine) {
+      if (!audioAttivo || !("speechSynthesis" in window)) return false;
+      try {
+        window.speechSynthesis.cancel();
+        const msg = new SpeechSynthesisUtterance(testo);
+        msg.lang = "it-IT";
+        msg.rate = 1.0;
+        msg.pitch = 1.0;
+        const voci = window.speechSynthesis.getVoices();
+        const voceIt = voci.find(v => v.lang && v.lang.startsWith("it"));
+        if (voceIt) msg.voice = voceIt;
+        msg.onend = () => { if (onFine) onFine(); };
+        msg.onerror = () => { if (onFine) onFine(); };
+        window.speechSynthesis.speak(msg);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
     function getPalinsesto() {
-      const ora = Number(new Date().toLocaleString("it-IT", {
-        timeZone: "Europe/Rome", hour: "2-digit", hour12: false
-      }));
-      if (ora >= 6 && ora < 11) {
-        return { nome: "RASSEGNA MATTINA", titolo: "Prime Pagine, Meteo e Ultime Notizie", maxPagine: 21, maxNews: 8 };
+      const oraStr = new Date().toLocaleTimeString("it-IT", {
+        timeZone: "Europe/Rome", hour: "2-digit", minute: "2-digit", hour12: false
+      });
+      const [h, m] = oraStr.split(":").map(Number);
+      const min = h * 60 + m;
+
+      if (min >= 7 * 60 && min < 9 * 60) {
+        return { nome: "RASSEGNA MATTINA", titolo: "Prime Pagine, Breaking News e Meteo", maxPagine: 21, maxNews: 6, soloMeteo: false, soloIntro: false, voce: true };
       }
-      if (ora >= 11 && ora < 18) {
-        return { nome: "EDIZIONE GIORNO", titolo: "Le Notizie del Giorno in Tempo Reale", maxPagine: 6, maxNews: 16 };
+      if (min >= 13 * 60 && min < 14 * 60) {
+        return { nome: "EDIZIONE DELLE 13", titolo: "Le Notizie Principali del Giorno", maxPagine: 0, maxNews: 12, soloMeteo: false, soloIntro: false, voce: true };
       }
-      if (ora >= 18 && ora < 24) {
-        return { nome: "EDIZIONE SERA", titolo: "Il Punto della Giornata e i Principali Fatti", maxPagine: 5, maxNews: 18 };
+      if (min >= 19 * 60 + 55 && min < 20 * 60) {
+        return { nome: "TRA POCO • EDIZIONE SERA", titolo: "Alle 20:00 l'Edizione della Sera di brunorachiele.it", maxPagine: 0, maxNews: 0, soloMeteo: false, soloIntro: true, voce: true };
       }
-      return { nome: "NOTTE NEWS", titolo: "Aggiornamenti Notturni e Meteo Italia", maxPagine: 8, maxNews: 12 };
+      if (min >= 20 * 60 && min < 20 * 60 + 30) {
+        return { nome: "EDIZIONE SERA", titolo: "Le Notizie Principali della Giornata", maxPagine: 0, maxNews: 12, soloMeteo: false, soloIntro: false, voce: true };
+      }
+      if (min >= 20 * 60 + 30 && min < 20 * 60 + 45) {
+        return { nome: "METEO SERA", titolo: "Previsioni e Temperature in Tempo Reale", maxPagine: 0, maxNews: 0, soloMeteo: true, soloIntro: false, voce: true };
+      }
+      if (min >= 0 && min < 60) {
+        return { nome: "EDIZIONE NOTTE", titolo: "Riepilogo Notturno e Meteo Italia", maxPagine: 6, maxNews: 12, soloMeteo: false, soloIntro: false, voce: true };
+      }
+      return { nome: "DIRETTA 24H", titolo: "News, Prime Pagine e Meteo in Tempo Reale", maxPagine: 6, maxNews: 14, soloMeteo: false, soloIntro: false, voce: true };
     }
 
     function aggiornaOrologio() {
-      const ora = new Date();
-      document.getElementById("clock").textContent = ora.toLocaleTimeString("it-IT", {
+      document.getElementById("clock").textContent = new Date().toLocaleTimeString("it-IT", {
         timeZone: "Europe/Rome", hour12: false
       });
     }
@@ -481,9 +415,8 @@
     function aggiornaVelocitaTicker() {
       const el = document.getElementById("ticker-text");
       if (!el) return;
-      // Velocità costante e rilassata: ~55 pixel al secondo
       const larghezza = Math.max(el.scrollWidth, 1200);
-      const durataSec = Math.max(45, Math.round(larghezza / 55));
+      const durataSec = Math.max(50, Math.round(larghezza / 55));
       el.style.animation = "none";
       void el.offsetWidth;
       el.style.animation = `scroll ${durataSec}s linear infinite`;
@@ -521,9 +454,7 @@
             <div class="meteo-desc">${c.desc}</div>
           </div>
         `).join("");
-      } catch (e) {
-        console.warn("Errore meteo:", e);
-      }
+      } catch (e) { console.warn("Errore meteo:", e); }
     }
 
     async function caricaDati() {
@@ -541,9 +472,7 @@
           requestAnimationFrame(aggiornaVelocitaTicker);
         }
         costruisciCoda();
-      } catch (e) {
-        console.warn("In attesa di data/diretta.json:", e);
-      }
+      } catch (e) { console.warn("In attesa di data/diretta.json:", e); }
     }
 
     function costruisciCoda() {
@@ -555,16 +484,24 @@
       coda = [];
       coda.push({ tipo: "intro", durata: 5000, label: "APERTURA" });
 
+      if (pal.soloIntro) {
+        indice = 0;
+        return;
+      }
+      if (pal.soloMeteo && datiMeteo.length) {
+        coda.push({ tipo: "meteo", durata: 15000, label: "METEO ITALIA" });
+        indice = 0;
+        return;
+      }
+
       if (datiMeteo.length) {
         coda.push({ tipo: "meteo", durata: 12000, label: "METEO ITALIA" });
       }
-
-      if (datiDiretta.prime_pagine.length) {
+      if (datiDiretta.prime_pagine.length && pal.maxPagine > 0) {
         datiDiretta.prime_pagine.slice(0, pal.maxPagine).forEach(p => {
           coda.push({ tipo: "paper", durata: 8000, label: "PRIME PAGINE", data: p });
         });
       }
-
       datiDiretta.notizie.slice(0, pal.maxNews).forEach(n => {
         coda.push({ tipo: "news", durata: 12000, label: "NOTIZIE DEL GIORNO", data: n });
       });
@@ -590,10 +527,7 @@
     }
 
     function avviaSpotVideo(onFine) {
-      if (!VAST_TAG_URL || typeof google === "undefined" || !google.ima) {
-        onFine();
-        return;
-      }
+      if (!VAST_TAG_URL || typeof google === "undefined" || !google.ima) { onFine(); return; }
       const overlay = document.getElementById("ad-overlay");
       const adContainer = document.getElementById("ad-container");
       const videoEl = document.getElementById("ad-content-video");
@@ -640,29 +574,64 @@
       if (!coda.length) { timerSlide = setTimeout(prossima, 2000); return; }
 
       if (VAST_TAG_URL && Date.now() - ultimoSpot >= INTERVALLO_SPOT_MS) {
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
         avviaSpotVideo(prossima);
         return;
       }
 
+      const pal = getPalinsesto();
       const item = coda[indice];
       indice = (indice + 1) % coda.length;
       document.getElementById("section-label").textContent = item.label;
 
       if (item.tipo === "intro") {
         mostraSlide("slide-intro");
+        if (pal.voce && audioAttivo && pal.soloIntro) {
+          avviaBarra(12000);
+          const partito = leggiTesto(
+            "Gentili telespettatori, benvenuti. Tra pochi minuti inizia l'Edizione della Sera di brunorachiele punto it.",
+            () => { timerSlide = setTimeout(prossima, 1500); }
+          );
+          if (partito) return;
+        }
       } else if (item.tipo === "paper") {
         const img = document.getElementById("paper-img");
-        img.onerror = () => { prossima(); }; // Salta subito se l'immagine non carica
+        img.onerror = () => { prossima(); };
         img.src = item.data.url;
         document.getElementById("paper-title").textContent = item.data.testata;
         mostraSlide("slide-paper");
+        if (pal.voce && audioAttivo) {
+          avviaBarra(10000);
+          const partito = leggiTesto(
+            `In edicola oggi: prima pagina di ${item.data.testata}.`,
+            () => { timerSlide = setTimeout(prossima, 1200); }
+          );
+          if (partito) return;
+        }
       } else if (item.tipo === "meteo") {
         mostraSlide("slide-meteo");
+        if (pal.voce && audioAttivo && datiMeteo.length) {
+          const sintesi = datiMeteo.map(c => `${c.nome}, ${c.temp} gradi, ${c.desc}`).join(". ");
+          avviaBarra(18000);
+          const partito = leggiTesto(
+            `Meteo Italia in tempo reale. ${sintesi}.`,
+            () => { timerSlide = setTimeout(prossima, 1200); }
+          );
+          if (partito) return;
+        }
       } else if (item.tipo === "news") {
         document.getElementById("news-source").textContent = item.data.fonte;
         document.getElementById("news-title").textContent = item.data.titolo;
         document.getElementById("news-summary").textContent = item.data.riassunto || "";
         mostraSlide("slide-news");
+        if (pal.voce && audioAttivo) {
+          const testo = `${item.data.fonte}. ${item.data.titolo}. ${item.data.riassunto || ""}`;
+          avviaBarra(16000);
+          const partito = leggiTesto(testo, () => {
+            timerSlide = setTimeout(prossima, 800);
+          });
+          if (partito) return;
+        }
       }
 
       avviaBarra(item.durata);
@@ -675,6 +644,7 @@
       prossima();
       setInterval(caricaDati, 5 * 60 * 1000);
       setInterval(caricaMeteo, 30 * 60 * 1000);
+      setInterval(costruisciCoda, 60 * 1000);
     })();
   </script>
 </body>
