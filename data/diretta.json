@@ -1,45 +1,89 @@
 {
-  "aggiornato": "23/12/2026 19:02",
+  "aggiornato": "23/12/2026 19:15",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere.jpg?v=202612231902"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612231915"
     },
     {
-      "testata": "la Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/repubblica.jpg?v=202612231902"
-    },
-    {
-      "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/sole24ore.jpg?v=202612231902"
+      "testata": "La Repubblica",
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612231915"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/lastampa.jpg?v=202612231902"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612231915"
     },
     {
-      "testata": "Il Messaggero",
-      "url": "https://static.brunorachiele.it/copertine/messaggero.jpg?v=202612231902"
+      "testata": "Il Sole 24 Ore",
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612231915"
     },
     {
-      "testata": "il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/fattoquotidiano.jpg?v=202612231902"
+      "testata": "Il Fatto Quotidiano",
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612231915"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/ilgiornale.jpg?v=202612231902"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612231915"
     },
     {
-      "testata": "Libero",
-      "url": "https://static.brunorachiele.it/copertine/libero.jpg?v=202612231902"
+      "testata": "Libero Quotidiano",
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612231915"
     },
     {
-      "testata": "Avvenire",
-      "url": "https://static.brunorachiele.it/copertine/avvenire.jpg?v=202612231902"
+      "testata": "La Verità",
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612231915"
     },
     {
-      "testata": "La Gazzetta dello Sport",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta.jpg?v=202612231902"
+      "testata": "Il Tempo",
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612231915"
+    },
+    {
+      "testata": "Domani",
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612231915"
+    },
+    {
+      "testata": "QN Quotidiano Nazionale",
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612231915"
+    },
+    {
+      "testata": "Il Secolo XIX",
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612231915"
+    },
+    {
+      "testata": "Gazzetta del Sud",
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612231915"
+    },
+    {
+      "testata": "The New York Times",
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612231915"
+    },
+    {
+      "testata": "The Washington Post",
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612231915"
+    },
+    {
+      "testata": "Financial Times",
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612231915"
+    },
+    {
+      "testata": "Le Figaro",
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612231915"
+    },
+    {
+      "testata": "Le Monde",
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612231915"
+    },
+    {
+      "testata": "El País",
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612231915"
+    },
+    {
+      "testata": "El Mundo",
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612231915"
+    },
+    {
+      "testata": "ABC",
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612231915"
     }
   ],
   "notizie": [
@@ -51,21 +95,21 @@
     },
     {
       "fonte": "ANSA",
-      "titolo": "Un carosello di stelle festeggia il Natale",
-      "riassunto": "Nel cielo di Viterbo. Lo scatto dell'astrofotografo Marco Meniero",
-      "link": "https://www.ansa.it/canale_scienza/notizie/scienza_arte/2026/12/23/un-carosello-di-stelle-festeggia-il-natale-_baaf6ecd-586f-4ef4-8335-c18c7315896c.html"
+      "titolo": "Le mostre di Natale, da Hayez a Banksy e Stampone",
+      "riassunto": "A Pescara il collettivo Claire Fontaine, a Napoli il dialogo tra Longobardi e Gemito",
+      "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html"
     },
     {
       "fonte": "ANSA",
-      "titolo": "Meow Cat Fest, a Milano arriva il primo evento esperienziale sul gatto",
-      "riassunto": "Talk, adozioni, ironia social oltre a salute e nutrizione per evento lifestyle",
-      "link": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/22/meow-cat-fest-a-milano-arriva-il-primo-evento-esperienziale-sul-gatto_a5dd51cd-24d9-49b1-a760-b3f315e3104e.html"
+      "titolo": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
+      "riassunto": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
+      "link": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_d85627fa-74bf-4374-a061-604b1659d80f.html"
     },
     {
       "fonte": "ANSA",
-      "titolo": "Le emissioni dell'industria della moda hanno superato 1 miliardo di tonnellate",
-      "riassunto": "Tra le cause l'aumento dei volumi produttivi per l'ultra fast fashion e la produzione di poliestere",
-      "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/le-emissioni-dellindustria-della-moda-hanno-superato-1-miliardo-di-tonnellate_f731d107-a073-47cf-9938-81bc7a3bc13c.html"
+      "titolo": "Con le stelle di Natale, lo spirito natalizio in ogni angolo della casa",
+      "riassunto": "Dalle decorazioni per l'albero agli addobbi il grande classico reinterpretato",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/design_giardino/2026/11/19/con-le-stelle-di-natale-lo-spirito-natalizio-in-ogni-angolo-della-casa_5dbce877-82ed-4367-a9e7-a42e0c82bf42.html"
     },
     {
       "fonte": "Sky TG24",
@@ -117,6 +161,18 @@
     },
     {
       "fonte": "la Repubblica",
+      "titolo": "Il buono, il bello e l'infedele: tutti gli amori di Clint Eastwood",
+      "riassunto": "Due matrimoni, otto figli da sei donne, una primogenita ritrovata da adulta. Vita privata di un antidivo a cui non piaceva raccontarsi",
+      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_addio_amori_donne_figli_mogli-425822284/"
+    },
+    {
+      "fonte": "la Repubblica",
+      "titolo": "Famiglia nel bosco, i bambini a casa solo per Natale, Capodanno e Befana. Nessun rientro definitivo",
+      "riassunto": "Sei giorni con papà e mamma per tutte le festività. Il Tribunale per i minorenni dell’Aquila: progressi familiari insufficienti, genitori senza una strategia per riavere i figli. La difesa: “Weekend insieme...",
+      "link": "https://www.repubblica.it/cronaca/2026/12/23/news/famiglia_nel_bosco_i_bambini_a_casa_solo_per_natale_capodanno_e_befana_nessun_rientro_definitivo-425822231/"
+    },
+    {
+      "fonte": "la Repubblica",
       "titolo": "Franco Nero: “Quel film che Clint Eastwood non volle fare con me. C’erano troppe battute”",
       "riassunto": "Le carriere parallele di due “pistoleri” che non sono riusciti a incrociarsi sul set. “Ognuno di noi aveva il suo modo di interpretare quei personaggi. Sergio Corbucci diceva sempre: John Ford aveva John Wayne, Leone...",
       "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/franco_nero_intervista_morte_clint_eastwood_quel_film_che_non_volle_fare_con_me-425822126/"
@@ -126,18 +182,6 @@
       "titolo": "Contratti a tempo, ancora un rinvio: con la causale individuale nel 2027 possono durare fino a 24 mesi",
       "riassunto": "Il decreto Milleproroghe estende per un altro anno la possibilità di indicare “esigenze tecniche, organizzative o produttive” per motivare la necessità di prolungare un contratto a tempo determinato nel privat oltre...",
       "link": "https://www.repubblica.it/economia/2026/12/23/news/contratto_a_tempo_determinato_durata_24_mesi_causale_individuale_proroga-425822095/"
-    },
-    {
-      "fonte": "la Repubblica",
-      "titolo": "Valanga vicino a St. Moritz, muore Josef Caccia: aveva 29 anni. Feriti altri due bergamaschi",
-      "riassunto": "Il giovane di Gandino travolto durante un’uscita di scialpinismo nel pomeriggio del 22 dicembre. Altri due italiani estratti dalla neve e trasportati in ospedale",
-      "link": "https://www.repubblica.it/cronaca/2026/12/23/news/valanga_vicino_a_st_moritz_muore_josef_caccia_aveva_29_anni_feriti_altri_due_bergamaschi-425822008/"
-    },
-    {
-      "fonte": "la Repubblica",
-      "titolo": "Fondo neonati, salta l’affidamento a Cdp: nove miliardi di risparmi aperti ai privati",
-      "riassunto": "L’emendamento Marattin accolto dal governo cancella anche il criterio di prudenza. Guerra (Pd): mancano le regole su costi, investimenti e fisco. Carotenuto (M5S): “Privatizzazione strisciante. Inps foglia di fico”",
-      "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/23/news/fondo_neonati_salta_l_affidamento_a_cdp_nove_miliardi_di_risparmi_aperti_ai_privati-425821983/"
     },
     {
       "fonte": "Corriere della Sera",
