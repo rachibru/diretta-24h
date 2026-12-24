@@ -62,6 +62,52 @@ def clean_text(raw):
     text = re.sub(r"<[^>]+>", " ", text)
     return re.sub(r"\s+", " ", text).strip()
 
+def estrai_immagine(item, raw_desc):
+    # 1. Cerca in tag <enclosure type="image/...">
+    enclosure = item.find("enclosure")
+    if enclosure is not None:
+        url = enclosure.attrib.get("url", "")
+        if url.startswith("http"):
+            return url
+
+    # 2. Cerca in tag con namespace (media:content, media:thumbnail)
+    for child in item:
+        tag = child.tag.lower()
+        if tag.endswith("content") or tag.endswith("thumbnail"):
+            url = child.attrib.get("url", "")
+            if url.startswith("http") and not url.endswith(".mp4"):
+                return url
+
+    # 3. Cerca tag <img src="..."> dentro description o content:encoded
+    testo_ricerca = raw_desc or ""
+    for child in item:
+        if child.tag.lower().endswith("encoded") and child.text:
+            testo_ricerca += " " + child.text
+
+    match = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', testo_ricerca, re.IGNORECASE)
+    if match:
+        return match.group(1)
+
+    return ""
+
+def rileva_categoria(fonte, titolo, descrizione):
+    t = f"{titolo} {descrizione}".lower()
+    if any(k in t for k in ["meloni", "schlein", "salvini", "governo", "parlamento", "senato", "camera", "decreto", "elezioni", "quirinale", "mattarella", "ministro", "partito"]):
+        return "POLITICA"
+    if any(k in t for k in ["borsa", "pil", "inflazione", "banche", "bce", "tassi", "spread", "finanza", "euro", "mercati", "mutui", "fisco", "pensioni", "lavoro", "economia"]) or fonte == "Il Sole 24 Ore":
+        return "ECONOMIA"
+    if any(k in t for k in ["serie a", "champions", "juve", "inter", "milan", "napoli", "roma", "calcio", "sinner", "tennis", "f1", "ferrari", "motogp", "olimpiadi", "gol"]):
+        return "SPORT"
+    if any(k in t for k in ["usa", "trump", "biden", "ucraina", "russia", "putin", "gaza", "israele", "iran", "cina", "ue", "europa", "nato", "francia", "germania", "onu"]):
+        return "ESTERI"
+    if any(k in t for k in ["ai ", "intelligenza artificiale", "apple", "google", "meta", "microsoft", "iphone", "app ", "cyber", "social"]):
+        return "TECH"
+    if any(k in t for k in ["meteo", "pioggia", "neve", "temporali", "allerta", "caldo", "freddo", "vento"]):
+        return "METEO"
+    if any(k in t for k in ["arrestato", "omicidio", "incidente", "polizia", "carabinieri", "indagine", "tribunale", "morto", "feriti", "incendio", "terremoto", "sequestro"]):
+        return "CRONACA"
+    return "ULTIME NOTIZIE"
+
 notizie = []
 for fonte, url in FEEDS:
     try:
@@ -73,17 +119,25 @@ for fonte, url in FEEDS:
             xml_data = resp.read()
         root = ET.fromstring(xml_data)
         for item in root.findall(".//item")[:4]:
+            raw_desc = item.findtext("description") or ""
             titolo = clean_text(item.findtext("title"))
-            descrizione = clean_text(item.findtext("description"))
+            descrizione = clean_text(raw_desc)
             link = clean_text(item.findtext("link"))
             if not titolo or len(titolo) < 12:
                 continue
-            if len(descrizione) > 220:
-                descrizione = descrizione[:217].rsplit(" ", 1)[0] + "..."
+
+            immagine = estrai_immagine(item, raw_desc)
+            categoria = rileva_categoria(fonte, titolo, descrizione)
+
+            if len(descrizione) > 420:
+                descrizione = descrizione[:417].rsplit(" ", 1)[0] + "..."
+
             notizie.append({
                 "fonte": fonte,
+                "categoria": categoria,
                 "titolo": titolo,
                 "riassunto": descrizione,
+                "immagine": immagine,
                 "link": link
             })
     except Exception as e:
@@ -92,8 +146,10 @@ for fonte, url in FEEDS:
 if not notizie:
     notizie.append({
         "fonte": "brunorachiele.it",
+        "categoria": "IN DIRETTA",
         "titolo": "Segui tutti gli aggiornamenti in diretta su brunorachiele.it",
         "riassunto": "Rassegna stampa, meteo e notizie del giorno in continuo aggiornamento.",
+        "immagine": "",
         "link": "https://www.brunorachiele.it/"
     })
 
