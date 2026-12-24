@@ -588,6 +588,9 @@
   <script>
     // TAG VAST DI GOOGLE AD MANAGER
     const VAST_TAG_URL = "https://pubads.g.doubleclick.net/gampad/ads?iu=/23416602698/Diretta24h_Video&description_url=https%3A%2F%2Fwww.brunorachiele.it%2F&tfcd=0&npa=0&sz=640x480&min_ad_duration=5000&max_ad_duration=30000&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&correlator=";
+    // Per testare subito il player con lo spot ufficiale Google, sostituisci l'URL sopra con:
+    // "https://pubads.g.doubleclick.net/gampad/ads?iu=/21775744923/external/single_ad_samples&sz=640x480&cust_params=sample_ct%3Dlinear&ciu_szs=300x250%2C728x90&gdfp_req=1&output=vast&unviewed_position_start=1&env=vp&impl=s&correlator="
+
     let ultimoBloccoSpot = -1;
 
     const CITTA_METEO = [
@@ -881,14 +884,21 @@
           adDisplayContainer.initialize();
         }
         adsLoader = new google.ima.AdsLoader(adDisplayContainer);
-        adsLoader.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, () => { clearTimeout(safety); chiudi(); });
+        adsLoader.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, (e) => {
+          console.warn("Errore IMA / No Fill:", e.getError());
+          clearTimeout(safety);
+          chiudi();
+        });
         adsLoader.addEventListener(google.ima.AdsManagerLoadedEvent.Type.ADS_MANAGER_LOADED, (e) => {
           adsManager = e.getAdsManager(videoEl);
           adsManager.setVolume(0);
           adsManager.addEventListener(google.ima.AdEvent.Type.STARTED, () => clearTimeout(safety));
           adsManager.addEventListener(google.ima.AdEvent.Type.COMPLETE, chiudi);
           adsManager.addEventListener(google.ima.AdEvent.Type.ALL_ADS_COMPLETED, chiudi);
-          adsManager.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, chiudi);
+          adsManager.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, (err) => {
+            console.warn("Errore riproduzione spot:", err.getError());
+            chiudi();
+          });
           adsManager.init(adContainer.clientWidth, adContainer.clientHeight, google.ima.ViewMode.NORMAL);
           adsManager.start();
         });
@@ -897,7 +907,11 @@
         req.linearAdSlotWidth = adContainer.clientWidth || 640;
         req.linearAdSlotHeight = adContainer.clientHeight || 360;
         adsLoader.requestAds(req);
-      } catch (e) { clearTimeout(safety); chiudi(); }
+      } catch (e) {
+        console.warn("Eccezione IMA:", e);
+        clearTimeout(safety);
+        chiudi();
+      }
     }
 
     function prossima(primoAvvio = false) {
