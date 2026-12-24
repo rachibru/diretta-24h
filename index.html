@@ -179,6 +179,7 @@
       align-items: center;
       gap: 10px;
       margin-bottom: 12px;
+      flex-wrap: wrap;
     }
     .source-pill {
       background: var(--accent);
@@ -191,9 +192,10 @@
       border-radius: 3px;
     }
     .category-pill {
-      background: rgba(255, 255, 255, 0.14);
+      background: rgba(59, 130, 246, 0.35);
+      border: 1px solid rgba(147, 197, 253, 0.45);
       color: #f8fafc;
-      font-weight: 700;
+      font-weight: 800;
       font-size: 11px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -586,8 +588,7 @@
   <script>
     // TAG VAST DI GOOGLE AD MANAGER
     const VAST_TAG_URL = "https://pubads.g.doubleclick.net/gampad/ads?iu=/23416602698/Diretta24h_Video&description_url=https%3A%2F%2Fwww.brunorachiele.it%2F&tfcd=0&npa=0&sz=640x480&min_ad_duration=5000&max_ad_duration=30000&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&correlator=";
-    const INTERVALLO_SPOT_MS = 5 * 60 * 1000;
-    let ultimoSpot = Date.now();
+    let ultimoBloccoSpot = -1;
 
     const CITTA_METEO = [
       { nome: "Milano", lat: 45.4642, lon: 9.1900 },
@@ -870,7 +871,6 @@
         finito = true;
         overlay.classList.remove("active");
         if (adsManager) { try { adsManager.destroy(); } catch (e) {} adsManager = null; }
-        ultimoSpot = Date.now();
         onFine();
       };
       const safety = setTimeout(chiudi, 6000);
@@ -904,7 +904,15 @@
       clearTimeout(timerSlide);
       if (!coda.length) { timerSlide = setTimeout(() => prossima(true), 1500); return; }
 
-      if (VAST_TAG_URL && Date.now() - ultimoSpot >= INTERVALLO_SPOT_MS) {
+      // PUBBLICITÀ SINCRONIZZATA ALL'OROLOGIO (:00, :05, :10, :15, :20, :25...)
+      const bloccoCorrente = Math.floor(Date.now() / (5 * 60 * 1000));
+      const oraAdesso = new Date();
+      const minuto = oraAdesso.getMinutes();
+      const secondo = oraAdesso.getSeconds();
+      const isFinestraSpot = (minuto % 5 === 0 && secondo <= 45);
+
+      if (VAST_TAG_URL && isFinestraSpot && bloccoCorrente !== ultimoBloccoSpot) {
+        ultimoBloccoSpot = bloccoCorrente;
         if ("speechSynthesis" in window) window.speechSynthesis.cancel();
         avviaSpotVideo(() => prossima(false));
         return;
@@ -958,7 +966,7 @@
         }
       } else if (item.tipo === "news") {
         document.getElementById("news-source").textContent = item.data.fonte;
-        document.getElementById("news-category").textContent = item.data.categoria || "ULTIME NOTIZIE";
+        document.getElementById("news-category").textContent = item.data.categoria || "NOTIZIE";
         document.getElementById("news-title").textContent = item.data.titolo;
         document.getElementById("news-summary").textContent = item.data.riassunto || "";
 
