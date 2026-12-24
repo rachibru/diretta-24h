@@ -357,8 +357,8 @@
   </div>
 
   <script>
-    // INCOLLA QUI IL TUO TAG VAST DI GOOGLE AD MANAGER QUANDO SARÀ ATTIVO
-    const VAST_TAG_URL = "";
+    // TAG VAST DI GOOGLE AD MANAGER
+    const VAST_TAG_URL = "https://pubads.g.doubleclick.net/gampad/ads?iu=/23416602698/Diretta24h_Video&description_url=https%3A%2F%2Fwww.brunorachiele.it%2F&tfcd=0&npa=0&sz=640x480&min_ad_duration=5000&max_ad_duration=30000&gdfp_req=1&unviewed_position_start=1&output=vast&env=vp&impl=s&correlator=";
     const INTERVALLO_SPOT_MS = 5 * 60 * 1000; // Ogni 5 minuti
     let ultimoSpot = Date.now();
 
@@ -634,7 +634,7 @@
           adsManager.start();
         });
         const req = new google.ima.AdsRequest();
-        req.adTagUrl = VAST_TAG_URL;
+        req.adTagUrl = VAST_TAG_URL + Date.now();
         req.linearAdSlotWidth = adContainer.clientWidth || 640;
         req.linearAdSlotHeight = adContainer.clientHeight || 360;
         adsLoader.requestAds(req);
@@ -669,7 +669,6 @@
       if (item.tipo === "intro") {
         mostraSlide("slide-intro");
         if (pal.soloIntro) {
-          // Resta fermo sulla schermata senza ripetere l'annuncio in loop
           if (pal.voce && audioAttivo && !annuncioIntroFatto) {
             annuncioIntroFatto = true;
             leggiTesto("Gentili telespettatori, benvenuti. Tra pochi minuti inizia l'Edizione della Sera di brunorachiele punto it.");
