@@ -64,14 +64,12 @@ def clean_text(raw):
     return re.sub(r"\s+", " ", text).strip()
 
 def estrai_immagine(item, raw_desc):
-    # 1. Cerca in tag <enclosure type="image/...">
     enclosure = item.find("enclosure")
     if enclosure is not None:
         url = enclosure.attrib.get("url", "")
         if url.startswith("http"):
             return url
 
-    # 2. Cerca in tag con namespace (media:content, media:thumbnail)
     for child in item:
         tag = child.tag.lower()
         if tag.endswith("content") or tag.endswith("thumbnail"):
@@ -79,7 +77,6 @@ def estrai_immagine(item, raw_desc):
             if url.startswith("http") and not url.endswith(".mp4"):
                 return url
 
-    # 3. Cerca tag <img src="..."> dentro description o content:encoded
     testo_ricerca = raw_desc or ""
     for child in item:
         if child.tag.lower().endswith("encoded") and child.text:
@@ -91,23 +88,36 @@ def estrai_immagine(item, raw_desc):
 
     return ""
 
-def rileva_categoria(fonte, titolo, descrizione):
+def rileva_categoria(fonte, titolo, descrizione, item=None):
+    # 1. Prova prima a leggere il tag <category> nativo del feed RSS
+    if item is not None:
+        cat_raw = item.findtext("category")
+        if cat_raw:
+            cat_clean = clean_text(cat_raw).upper()
+            if 3 <= len(cat_clean) <= 18 and cat_clean not in ["HOME", "NEWS", "RSS", "NOTIZIE", "GENERALE"]:
+                return cat_clean
+
+    # 2. Fallback su parole chiave estese
     t = f"{titolo} {descrizione}".lower()
-    if any(k in t for k in ["meloni", "schlein", "salvini", "governo", "parlamento", "senato", "camera", "decreto", "elezioni", "quirinale", "mattarella", "ministro", "partito"]):
+    if any(k in t for k in ["meloni", "schlein", "salvini", "governo", "parlamento", "senato", "camera", "decreto", "elezioni", "quirinale", "mattarella", "ministro", "partito", "politica", "voto", "referendum"]):
         return "POLITICA"
-    if any(k in t for k in ["borsa", "pil", "inflazione", "banche", "bce", "tassi", "spread", "finanza", "euro", "mercati", "mutui", "fisco", "pensioni", "lavoro", "economia"]) or fonte == "Il Sole 24 Ore":
+    if any(k in t for k in ["borsa", "pil", "inflazione", "banche", "bce", "tassi", "spread", "finanza", "euro", "mercati", "mutui", "fisco", "pensioni", "lavoro", "economia", "tasse", "aziende", "stipendi"]) or fonte == "Il Sole 24 Ore":
         return "ECONOMIA"
-    if any(k in t for k in ["serie a", "champions", "juve", "inter", "milan", "napoli", "roma", "calcio", "sinner", "tennis", "f1", "ferrari", "motogp", "olimpiadi", "gol"]):
+    if any(k in t for k in ["serie a", "champions", "juve", "inter", "milan", "napoli", "roma", "lazio", "calcio", "sinner", "tennis", "f1", "ferrari", "motogp", "olimpiadi", "gol", "sport", "campionato", "allenatore"]):
         return "SPORT"
-    if any(k in t for k in ["usa", "trump", "biden", "ucraina", "russia", "putin", "gaza", "israele", "iran", "cina", "ue", "europa", "nato", "francia", "germania", "onu"]):
+    if any(k in t for k in ["usa", "trump", "biden", "ucraina", "russia", "putin", "gaza", "israele", "iran", "cina", "ue", "europa", "nato", "francia", "germania", "onu", "mondo", "esteri", "guerra", "pace"]):
         return "ESTERI"
-    if any(k in t for k in ["ai ", "intelligenza artificiale", "apple", "google", "meta", "microsoft", "iphone", "app ", "cyber", "social"]):
+    if any(k in t for k in ["ai ", "intelligenza artificiale", "apple", "google", "meta", "microsoft", "iphone", "app ", "cyber", "social", "tech", "tecnologia", "digitale", "smartphone"]):
         return "TECH"
-    if any(k in t for k in ["meteo", "pioggia", "neve", "temporali", "allerta", "caldo", "freddo", "vento"]):
+    if any(k in t for k in ["meteo", "pioggia", "neve", "temporali", "allerta", "caldo", "freddo", "vento", "temperature", "maltempo"]):
         return "METEO"
-    if any(k in t for k in ["arrestato", "omicidio", "incidente", "polizia", "carabinieri", "indagine", "tribunale", "morto", "feriti", "incendio", "terremoto", "sequestro"]):
+    if any(k in t for k in ["salute", "medicina", "ospedale", "malattia", "vaccino", "virus", "sanità", "ricerca", "scienza", "medici"]):
+        return "SALUTE"
+    if any(k in t for k in ["cinema", "film", "serie tv", "musica", "sanremo", "libro", "mostra", "teatro", "cultura", "spettacolo", "attore", "cantante"]):
+        return "CULTURA"
+    if any(k in t for k in ["arrestato", "omicidio", "incidente", "polizia", "carabinieri", "indagine", "tribunale", "morto", "feriti", "incendio", "terremoto", "sequestro", "cronaca", "processo", "denuncia"]):
         return "CRONACA"
-    return "ULTIME NOTIZIE"
+    return "NOTIZIE"
 
 notizie = []
 titoli_visti = set()
@@ -154,7 +164,7 @@ for fonte, url in FEEDS:
             titoli_visti.add(titolo_key)
 
             immagine = estrai_immagine(item, raw_desc)
-            categoria = rileva_categoria(fonte, titolo, descrizione)
+            categoria = rileva_categoria(fonte, titolo, descrizione, item)
 
             if len(descrizione) > 420:
                 descrizione = descrizione[:417].rsplit(" ", 1)[0] + "..."
