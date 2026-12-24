@@ -5,6 +5,7 @@ import html
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 
 # Ora italiana
 now_utc = datetime.now(timezone.utc)
@@ -46,7 +47,7 @@ prime_pagine = [
 # 2. Feed RSS notizie del giorno + brunorachiele.it
 FEEDS = [
     ("ANSA", "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"),
-    ("Corriere della Sera", "https://xml2.corriereobjects.it/rss/homepage.xml"),
+    ("Corriere della Sera", "https://xml2.corriereobjects.it/rss/ultimora.xml"),
     ("La Repubblica", "https://www.repubblica.it/rss/homepage/rss2.0.xml"),
     ("Il Sole 24 Ore", "https://www.ilsole24ore.com/rss/italia.xml"),
     ("La Stampa", "https://www.lastampa.it/rss/copertina.xml"),
@@ -109,6 +110,8 @@ def rileva_categoria(fonte, titolo, descrizione):
     return "ULTIME NOTIZIE"
 
 notizie = []
+titoli_visti = set()
+
 for fonte, url in FEEDS:
     try:
         req = urllib.request.Request(
@@ -118,13 +121,37 @@ for fonte, url in FEEDS:
         with urllib.request.urlopen(req, timeout=12) as resp:
             xml_data = resp.read()
         root = ET.fromstring(xml_data)
-        for item in root.findall(".//item")[:4]:
+
+        aggiunte_fonte = 0
+        for item in root.findall(".//item"):
+            if aggiunte_fonte >= 4:
+                break
+
+            # Filtro data: salta notizie più vecchie di 24 ore
+            pub_date_str = item.findtext("pubDate")
+            if pub_date_str:
+                try:
+                    pub_dt = parsedate_to_datetime(pub_date_str)
+                    if pub_dt.tzinfo is None:
+                        pub_dt = pub_dt.replace(tzinfo=timezone.utc)
+                    if (now_utc - pub_dt) > timedelta(hours=24):
+                        continue
+                except Exception:
+                    pass
+
             raw_desc = item.findtext("description") or ""
             titolo = clean_text(item.findtext("title"))
             descrizione = clean_text(raw_desc)
             link = clean_text(item.findtext("link"))
+
             if not titolo or len(titolo) < 12:
                 continue
+
+            # Controllo anti-doppioni
+            titolo_key = titolo.lower()
+            if titolo_key in titoli_visti:
+                continue
+            titoli_visti.add(titolo_key)
 
             immagine = estrai_immagine(item, raw_desc)
             categoria = rileva_categoria(fonte, titolo, descrizione)
@@ -140,6 +167,7 @@ for fonte, url in FEEDS:
                 "immagine": immagine,
                 "link": link
             })
+            aggiunte_fonte += 1
     except Exception as e:
         print(f"Errore feed {fonte}: {e}")
 
