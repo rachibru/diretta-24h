@@ -1,92 +1,100 @@
 {
-  "aggiornato": "30/12/2026 12:00",
+  "aggiornato": "30/12/2026 12:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612301210"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612301210"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612301210"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612301210"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612301210"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612301210"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612301210"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612301210"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612301210"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612301210"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612301210"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612301210"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612301210"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612301210"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612301210"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612301210"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612301210"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612301210"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612301210"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612301210"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612301200"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612301210"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Governatore, salgono a 10 morti nel raid ucraino sulla regione russa Kursk",
+      "riassunto": "Ventisette i feriti, otto civiuli tra le vittime",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/governatore-salgono-a-10-morti-nel-raid-ucraino-sulla-regione-russa-kursk_1f3a411a-b175-4122-a946-a82e4e3370f0.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "NOTIZIE",
@@ -112,12 +120,12 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/stellantis-cede-a-samsung-sdi-la-sua-quota-nella-fabbrica-usa-di-batterie_b376c30d-1669-45e6-9c58-0aafd6dbd7df.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "ECONOMIA",
-      "titolo": "Borsa: l'Europa apre positiva, Francoforte +0,18%",
-      "riassunto": "Parigi +0,12%, Madrid +0,05%, Londra +0,36%",
+      "fonte": "La Repubblica",
+      "categoria": "POLITICA",
+      "titolo": "Dalla Revolución al fascino del Che, la fiaba di Cuba conquistò la sinistra e stregò pure la destra",
+      "riassunto": "Tra esaltazione del mito castrista e rimozione degli aspetti più brutali del regime, come politici italiani e cultura pop non furono immuni dal fascino dell’Avana",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/borsa-leuropa-apre-positiva-francoforte-018_ace73e71-265a-4dcb-bb8d-3d66172fc60e.html"
+      "link": "https://www.repubblica.it/politica/2026/12/30/news/revolucion_che_fiaba_cuba_sinistra_destra-425835356/"
     },
     {
       "fonte": "La Repubblica",
@@ -129,27 +137,19 @@
     },
     {
       "fonte": "La Repubblica",
+      "categoria": "CRONACA",
+      "titolo": "Neve sulle Alpi e temperature più basse: il nuovo anno porta con sé il freddo",
+      "riassunto": "Per il primo weekend del 2027 le proiezioni indicano un ulteriore calo delle temperature e possibili nevicate sulle Alpi e sui rilievi appenninici",
+      "immagine": "",
+      "link": "https://www.repubblica.it/cronaca/2026/12/30/news/neve_previsioni_meteo_gennaio_capodanno_valle_d_aosta_alpi-425835148/"
+    },
+    {
+      "fonte": "La Repubblica",
       "categoria": "POLITICA",
       "titolo": "Cause contro lo Stato, il governo chiede aiuto all’IA per evitarle",
       "riassunto": "L’iniziativa del dipartimento della Funzione pubblica di Palazzo Chigi guidato dal ministro di Forza Italia Paolo Zangrillo",
       "immagine": "",
       "link": "https://www.repubblica.it/politica/2026/12/30/news/governo_aiuto_ia_cause_contro_stato-425835144/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "TENNIS",
-      "titolo": "Djokovic avverte Sinner prima della finale del Six Kings: “Per te sarà difficile rientrare”",
-      "riassunto": "Il serbo, da Riad, alla viglia della sfida con Musetti “L’infortunio al ginocchio è molto delicato. Il calendario troppo fitto è un tema. I tennisti vanno preservati”",
-      "immagine": "",
-      "link": "https://www.repubblica.it/sport/tennis/2026/12/30/news/djokovic_sinner_ginocchio_difficile_rientro-425835035/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "CRONACA",
-      "titolo": "Lethicia Aline Willians, chi era la ragazza brasiliana uccisa nel centro di Bologna",
-      "riassunto": "Arrivata quest’anno in Italia, aveva 22 anni. Al padre aveva detto di aver trovato lavoro come babysitter a Roma. L’ultimo messaggio alla famiglia: “Sono da un’amica a Bologna”",
-      "immagine": "",
-      "link": "https://bologna.repubblica.it/cronaca/2026/12/30/news/lethicia_aline_willians_chi_era_la_ragazza_brasiliana_uccisa_nel_centro_di_bologna-425834948/"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -217,6 +217,22 @@
     },
     {
       "fonte": "Il Fatto Quotidiano",
+      "categoria": "CALCIO",
+      "titolo": "“Giochiamo le partite dieci contro dieci. Non sono pazzo, il calcio sta diventando noioso”: la proposta di Del Piero fa discutere",
+      "riassunto": "Il pallone che si addormenta tra mille passaggi orizzontali ha trovato il suo eretico eccellente: Alessandro Del Piero. L’ex capitano della Juve ha proposto di abolire l’undici contro undici e rivoluzionare il calcio, giocando le partite in dieci giocatori: nove di movimento più il portiere. L’idea, destinata a spaccare lo spogliatoio e i salotti, parte […] L'articolo “Giochiamo le partite dieci contro dieci. Non...",
+      "immagine": "",
+      "link": "https://www.ilfattoquotidiano.it/2026/12/30/giochiamo-partite-dieci-contro-dieci-non-sono-pazzo-calcio-noioso-proposta-del-piero-fa-discutere/8615938/"
+    },
+    {
+      "fonte": "Il Fatto Quotidiano",
+      "categoria": "TRENDING NEWS",
+      "titolo": "Precipita per oltre 500 metri durante la discesa dal Corno Grande: morta sul Gran Sasso Eleonora Lanini, aveva 27 anni e una grande passione per l’alpinismo",
+      "riassunto": "Ventisette anni e una grande passione per l’alpinismo. Eleonora Lanini è morta martedì 29 dicembre sul Gran Sasso, durante un’escursione con alcuni amici: si trovava a circa 2.500 metri di quota, sul versante teramano del massiccio, quando è precipitata per oltre 500 metri mentre percorreva la via delle Creste, sul Corno Grande. Il gruppo di […] L'articolo Precipita per oltre 500 metri durante la discesa dal...",
+      "immagine": "",
+      "link": "https://www.ilfattoquotidiano.it/2026/12/30/precipita-per-oltre-500-metri-durante-la-discesa-dal-corno-grande-morta-sul-gran-sasso-eleonora-lanini-aveva-27-anni-e-una-grande-passione-per-lalpinismo/8615943/"
+    },
+    {
+      "fonte": "Il Fatto Quotidiano",
       "categoria": "CRONACA",
       "titolo": "Una voragine di 15 metri si è aperta in una strada di Roma, evacuata una palazzina",
       "riassunto": "Una voragine profonda circa 15 metri si è aperta in via Frascati, nel quartiere Tuscolano di Roma, in seguito alla rottura di una tubatura idrica. L’episodio si è verificato nel primo pomeriggio di ieri, 29 dicembre, facendo scattare l’intervento dei Vigili del Fuoco e l’attivazione delle misure di sicurezza nell’area interessata dal cedimento. Durante le […] L'articolo Una voragine di 15 metri si è aperta in una...",
@@ -232,52 +248,36 @@
       "link": "https://www.ilfattoquotidiano.it/2026/12/30/melonellum-vigano-corte-costituzionale-sentenza-notizie/8615922/"
     },
     {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "CRONACA",
-      "titolo": "Sea-Watch denuncia: “Niente soccorso, per l’Italia il migrante era già morto”. Rianimato a bordo, evacuato da Malta",
-      "riassunto": "Per le autorità italiane non c’erano più speranze di salvarlo. Ma il suo cuore ha ripreso a battere mentre i medici di Sea-Watch continuavano a rianimarlo a bordo della Sea-Watch 5. E solo dopo una notte di attesa, ricostruisce e denuncia l’ong, un elicottero di Malta lo ha trasferito a terra. È il più grave […] L'articolo Sea-Watch denuncia: “Niente soccorso, per l’Italia il migrante era già morto”. Rianimato a...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/30/sea-watch-migrante-rianimato-italia-notizie/8615937/"
-    },
-    {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "TRENDING NEWS",
-      "titolo": "“Burioni vuole screditarmi come una Cicciolina qualsiasi. La gente non vuole più vaccinarsi, i numeri sono scomodi”: lo sfogo di Heather Parisi",
-      "riassunto": "“Spogliarsi dei propri vestiti è molto più dignitoso che spogliarsi dell’etica professionale, ingannando la gente per riempire le proprie tasche”. Heather Parisi scrive così a Roberto Burioni in uno dei loro ormai noti botta e risposta via social. Il motivo dell’ultimo scontro? I vaccini, ovviamente. La showgirl su X sciorina numeri che mostrano quello che […] L'articolo “Burioni vuole screditarmi come una...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/30/burioni-vuole-screditarmi-come-una-cicciolina-qualsiasi-la-gente-non-vuole-piu-vaccinarsi-i-numeri-sono-scomodi-lo-sfogo-di-heather-parisi/8615934/"
+      "fonte": "Sky TG24",
+      "categoria": "ESTERI",
+      "titolo": "Buenos Aires, protesta contro gli attacchi Usa a Cuba",
+      "riassunto": "Manifestazione a Buenos Aires contro gli attacchi militari statunitensi a Cuba. Martedì 29 dicembre partiti di sinistra, sindacati e gruppi sociali hanno raggiunto l'ambasciata americana per protestare contro i raid su L'Avana. Durante il corteo, il premio Nobel per la Pace Adolfo Pérez Esquivel ha chiesto la revoca delle sanzioni e un risarcimento per i danni. Sul piano diplomatico, Washington è chiamata a...",
+      "immagine": "https://tg24.sky.it/assets/images/bab01372b85d0781a5b0e984f42d00c6d8600cb6/skytg24/it/mondo/video/2026/12/30/1150412_1798624676768_thumb_494.0000001_1798625079304.jpg",
+      "link": "https://tg24.sky.it/mondo/video/2026/12/30/attacco-usa-cuba-proteste-buenos-aires-1150412"
     },
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
-      "titolo": "Usa, allarme bomba su un aereo Frontier Airlines a New York",
-      "riassunto": "Un aereo della compagnia Frontier Airlines è stato evacuato martedì pomeriggio all'aeroporto LaGuardia di New York dopo una minaccia bomba. L'Autorità portuale di New York e del New Jersey ha precisato che l'allarme è stato ritenuto non credibile.",
-      "immagine": "https://tg24.sky.it/assets/images/58f80446d244326b4123afbaedf85ffbb6b8dba4/skytg24/it/mondo/video/2026/12/30/1150409_1798621351519_thumb_494.0000001_1798621474425.jpg",
-      "link": "https://tg24.sky.it/mondo/video/2026/12/30/usa-allarme-bomba-aereo-new-york-1150409"
-    },
-    {
-      "fonte": "Sky TG24",
-      "categoria": "SPORT",
-      "titolo": "Hawaii, vasto incendio divora oltre 450 acri a Kona",
-      "riassunto": "Un vasto incendio sta interessando la zona di Kona, sull'isola di Hawaii. Il rogo, divampato lunedì 28 dicembre, ha già bruciato oltre 450 acri di terreno e ha richiesto l'intervento della Guardia nazionale, con tre elicotteri impegnati nelle operazioni di spegnimento. Ventisei militari sono stati inoltre mobilitati per avvisare porta a porta gli abitanti delle aree coinvolte e supportare le evacuazioni. Per...",
-      "immagine": "https://tg24.sky.it/assets/images/32eba1e3519f8d05d4358bdf4ff3164093f72d0c/skytg24/it/mondo/video/2026/12/30/1150408_1798620893570_thumb_494.0000001_1798621272014.jpg",
-      "link": "https://tg24.sky.it/mondo/video/2026/12/30/incendio-hawaii-1150408"
-    },
-    {
-      "fonte": "Sky TG24",
-      "categoria": "ECONOMIA",
-      "titolo": "Usa, due caccia F-16 si scontrano sulla pista di Tucson",
-      "riassunto": "Due caccia F-16 della Guardia nazionale aerea dell'Arizona si sono scontrati sulla pista di rullaggio dell'aeroporto internazionale di Tucson, negli Stati Uniti. Secondo la Federal Aviation Administration, il primo aereo era stato invitato a fermarsi da un controllore di volo, ma il velivolo che lo seguiva lo ha colpito nella parte posteriore. I due piloti sono usciti dagli abitacoli senza apparenti ferite e sono...",
-      "immagine": "https://tg24.sky.it/assets/images/244803d638268aff7a7b483b1004f42e08694a1f/skytg24/it/mondo/video/2026/12/30/1150405_1798619133996_thumb_494.0000001_1798621261143.jpg",
-      "link": "https://tg24.sky.it/mondo/video/2026/12/30/usa-caccia-f-16-scontro-pista-tucson-1150405"
+      "titolo": "Cuba dopo attacco Usa, Trump: \"Altro attacco se serve\". Papa Leone: \"Dialogo urgente\" LIVE",
+      "riassunto": "\"Rubio è stato inviato a presentare le nostre condizioni a Cuba\" e i colloqui \"stanno andando bene\", ma gli Usa faranno un altro \"attacco se necessario\": lo dice Trump, nel mirino dell'Onu. Russia e Cina portano il caso al Consiglio di sicurezza. Papa Leone XIV: \"Urgente autorità cubane e Usa avviino dialogo\". Castro avrebbe detto alla famiglia di ucciderlo per non essere catturato vivo in caso di invasione. Gli...",
+      "immagine": "https://tg24.sky.it/assets/images/f887e1208e45908c6d17d37a0ca5cf681ea44d7b/skytg24/it/mondo/2026/12/30/cuba-attacco-usa-news-diretta/trump_Mar-a-Lago.jpeg",
+      "link": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
     },
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
-      "titolo": "Guerra Iran, nave cisterna in fiamme nello Stretto di Hormuz. LIVE",
-      "riassunto": "Una petroliera è stata colpita da proiettili di origine sconosciuta nello Stretto di Hormuz. Gli equipaggi sono al sicuro e non sono stati segnalati danni ambientali. L'attacco, il secondo dopo quello agli impianti della raffineria saudita di Jazan, è avvenuto tra Iran e Oman",
+      "titolo": "Guerra Iran, Teheran: \"Tre petroliere in fiamme dopo aver urtato mine a Hormuz\". LIVE",
+      "riassunto": "Tre petroliere \"sono esplose e hanno preso fuoco\" a est dello Stretto di Hormuz dopo aver urtato mine navali: lo riferisce la Marina militare iraniana, portando a quattro il totale delle navi esplose tra la notte e la mattina in una zona definita \"non autorizzata\" Resta alta la tensione nell'area tra Iran e Oman, dove era già stata segnalata una petroliera colpita da proiettili di origine sconosciuta, senza...",
       "immagine": "https://tg24.sky.it/assets/images/54b68c9133bac0183714e68eb176cc0fa7fb4ec6/skytg24/it/mondo/2026/09/21/guerra-iran-usa-trump-news-diretta/petroliera_ansa.jpg",
       "link": "https://tg24.sky.it/mondo/2026/12/30/guerra-iran-usa-trump-news-diretta"
+    },
+    {
+      "fonte": "Sky TG24",
+      "categoria": "ESTERI",
+      "titolo": "Papa Leone: \"Percorso di dialogo tra Cuba e Usa è urgente, scongiurare escalation\"",
+      "riassunto": "\"Il bene del popolo cubano deve essere al centro di ogni considerazione e deve orientare ogni decisione\", ha aggiunto il Pontefice: \" È necessario superare ogni forma di violenza e favorire un percorso di dialogo e pace nel pieno rispetto della dignità umana, dei diritti umani, delle libertà civili e della sovranità nazionale\"",
+      "immagine": "https://tg24.sky.it/assets/images/0ab25b3c0f3fc903d7ff08d391e05b79b1e658b6/skytg24/it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa/497BE9512D47D4DAEFAF3D4606392AB4.JPG",
+      "link": "https://tg24.sky.it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa"
     },
     {
       "fonte": "brunorachiele.it",
