@@ -1,92 +1,100 @@
 {
-  "aggiornato": "31/12/2026 23:50",
+  "aggiornato": "01/01/2027 00:00",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701010000"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701010000"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701010000"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701010000"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701010000"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701010000"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701010000"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701010000"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701010000"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701010000"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701010000"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701010000"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701010000"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701010000"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701010000"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701010000"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701010000"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701010000"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701010000"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701010000"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612312350"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701010000"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
+      "riassunto": "Tariffe aumentate rispetto a quelle previste del 25%",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_0216eac7-ec5f-4b2a-a4a8-9767866ef67f.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "SPORT",
@@ -110,14 +118,6 @@
       "riassunto": "Il presidente Usa in un'intervista alla Nbc News",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_8f6afbb9-a129-4b37-9ad7-2fb02cb83b87.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
-      "riassunto": "Testimoni: 'Mai visto carri armati per le strade da rivoluzione di Fidel Castro nel 1959'",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_271a2393-a0c5-491a-b115-fe235bb383e9.html"
     },
     {
       "fonte": "La Repubblica",
@@ -257,14 +257,6 @@
     },
     {
       "fonte": "Sky TG24",
-      "categoria": "ESTERI",
-      "titolo": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
-      "riassunto": "La misura, come fa sapere la Casa Bianca, \"entrerà in vigore in una data stabilita dal segretario al Commercio tramite un avviso nel Federal Register, comunque non oltre una settimana dalla pubblicazione di tale avviso\"",
-      "immagine": "https://tg24.sky.it/assets/images/db998b267f3157ddbb157d5c636ee745462d0ab8/skytg24/it/economia/2026/07/21/dazi-usa-canada-trump-carney/trump_carney_ansa.jpg",
-      "link": "https://tg24.sky.it/mondo/2026/12/31/trump-dazi-canada-auto"
-    },
-    {
-      "fonte": "Sky TG24",
       "categoria": "ECONOMIA",
       "titolo": "Capodanno 2027, da Sydney a Dubai: i festeggiamenti per l'inizio del nuovo anno. FOTO",
       "riassunto": "La mezzanotte che apre il 2027 è già scattata nelle isole dell'Oceano Pacifico centrale: uno dei primi luoghi a celebrare è stato Kiritimati (isola di Christmas), nella Repubblica di Kiribati. C'è anche qualche città che ha anticipato i fuochi d'artificio, come Sydney, per permettere alle famiglie con bimbi piccoli di non aspettare le 24. Dopo Nuova Zelanda e Australia, si sta festeggiando in Asia. Poi toccherà a...",
@@ -278,6 +270,14 @@
       "riassunto": "Le autorità ucraine denunciano un attacco con drone, tra le vittime anche un bambino. Il presidente russo parla nel suo messaggio di Capodanno ringraziando i concittadini per il fatto di \"rimanere uniti\". Trump intanto ha sentito lo stesso Putin: nuovi negoziati tra Russia e Ucraina sono in programma a gennaio negli Emirati, con la mediazione Usa. Effettuato scambio di prigionieri di guerra presso il valico di...",
       "immagine": "https://tg24.sky.it/assets/images/014b59a41e75e168463fac61e43cfaea25c5a650/skytg24/it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta/putin_ansa.jpg",
       "link": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta"
+    },
+    {
+      "fonte": "Sky TG24",
+      "categoria": "POLITICA",
+      "titolo": "Discorso fine anno, Mattarella: no a Paesi forti che si dividono i continenti",
+      "riassunto": "",
+      "immagine": "https://tg24.sky.it/assets/images/7cd78681da75ea208371af5b38df0edf919e3ee9/skytg24/it/politica/video/2026/12/31/1150673_1798752627438_thumb_494.0000001_1798752679276.jpg",
+      "link": "https://tg24.sky.it/politica/video/2026/12/31/discorso-fine-anno-mattarella-no-a-paesi-forti-che-si-dividono-i-continenti-1150673"
     },
     {
       "fonte": "brunorachiele.it",
