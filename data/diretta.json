@@ -1,92 +1,116 @@
 {
-  "aggiornato": "31/12/2026 08:30",
+  "aggiornato": "31/12/2026 08:40",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612310840"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612310840"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612310840"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612310840"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612310840"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612310840"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612310840"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612310840"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612310840"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612310840"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612310840"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612310840"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612310840"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612310840"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612310840"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612310840"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612310840"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612310840"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612310840"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612310840"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612310830"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612310840"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ECONOMIA",
+      "titolo": "Il gas parte in rialzo (+2,7%) a 65,6 euro al Megawattora",
+      "riassunto": "Sul mercato di Amsterdam di riferimento per l'Europa",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/il-gas-parte-in-rialzo-27-a-656-euro-al-megawattora_4227f8f8-40e8-4dea-91b7-667247c83cfe.html"
+    },
+    {
+      "fonte": "ANSA",
+      "categoria": "ECONOMIA",
+      "titolo": "Borsa: l'Asia tiene dopo i verbali Fed, bene i listini cinesi",
+      "riassunto": "In Europa future incerti, chiuse per tutta la giornata Milano e Francoforte",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-lasia-tiene-dopo-i-verbali-fed-bene-i-listini-cinesi_9990adc4-1ce9-435e-9006-67a7f5b4f677.html"
+    },
+    {
+      "fonte": "ANSA",
+      "categoria": "NOTIZIE",
+      "titolo": "++ Petrolio in forte rialzo, +4% ++",
+      "riassunto": "Wti a 79,88 dollari al barile, Brent a 87,97",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/-petrolio-in-forte-rialzo-4-_b5baba3a-108e-4abc-b21a-7f5d751f6f23.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -96,28 +120,12 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_c4164c2b-cd76-4da5-af35-f07e1fd8e161.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "POLITICA",
-      "titolo": "Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11%",
-      "riassunto": "Pesano le tensioni Cina-Usa e la crisi geopolitica",
+      "fonte": "La Repubblica",
+      "categoria": "DIRITTI E CONSUMI",
+      "titolo": "Bollo auto, scatta l’esenzione. Attenzione agli addebiti automatici e ai messaggi delle Regioni",
+      "riassunto": "Dal primo gennaio alcuni automobilisti non saranno tenuti a pagare la tassa automobilistica. Ma bisogna tenere d’occhio i requisiti e anche i messaggi di promemoria. I Consumatori: tanta confusione e regioni in ordine sparso",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_e40498b5-661b-4831-8943-4b3d04139774.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Xi a Putin: Cina e Russia 'mantengano contatti stretti' anche nel 2027",
-      "riassunto": "Scambio di auguri per il nuovo anno tra i due presidenti",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel-2027_199c31f7-2f67-49d9-b1b9-010b86c6adc0.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
-      "riassunto": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html"
+      "link": "https://www.repubblica.it/economia/diritti-e-consumi/2026/12/31/news/bollo_auto_scatta_l_esenzione_attenzione_agli_addebiti_automatici_e_ai_messaggi_delle_regioni-425836633/"
     },
     {
       "fonte": "La Repubblica",
@@ -144,14 +152,6 @@
       "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_attacco_vietnam-425836815/"
     },
     {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”",
-      "riassunto": "In Florida, il luogo più vicino a Cuba tra disdette dei vacanzieri e il ricordo della crisi dei missili: “Non c’è nessun pericolo”",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/"
-    },
-    {
       "fonte": "Il Sole 24 Ore",
       "categoria": "ITALIA",
       "titolo": "Libano, la missione Onu Unifil alle battute finali: oggi si conclude il mandato, ritiro graduale nel 2027",
@@ -171,7 +171,7 @@
       "fonte": "Il Sole 24 Ore",
       "categoria": "ITALIA",
       "titolo": "Consulta a febbraio, sale l’ipotesi del voto il 23 maggio. Idea «Popolari per Meloni»",
-      "riassunto": "A unire i puntini si fa presto. Da un lato il presidente della Corte costituzionale, Francesco Viganò , conferma a Repubblica che il verdetto sulla nuova legge...",
+      "riassunto": "Fazzolari benedice le urne anticipate e invita i centristi a federarsi. Si va verso la chiusura «consensuale» della legislatura",
       "immagine": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/Imagoeconomica_1802093-U21100627408WQp-1440x752@IlSole24Ore-Web.jpg",
       "link": "https://www.ilsole24ore.com/art/consulta-febbraio-sale-l-ipotesi-voto-23-maggio-idea-popolari-meloni-AJwd7p0C"
     },
@@ -214,38 +214,6 @@
       "riassunto": "Lo Zar: «Mosca vuole la pace, non l’armistizio»",
       "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2026/12/30/231634952-290debbf-b948-4211-9863-421bf66abe06.jpg",
       "link": "https://www.lastampa.it/esteri/2026/12/31/diretta/guerra_russia_ucraina_news_oggi-15839859/"
-    },
-    {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "CALCIO",
-      "titolo": "Il gatto entra in campo e si accovaccia sulla linea di porta: partita sospesa | Domeniche Bestiali",
-      "riassunto": "E che, non lo fai il countdown per entrare nel 2027 con Domeniche Bestiali? Ma certo, vi aiutiamo pure, con un cronometro speciale che invece di partire dai classici dieci secondi al nuovo anno parte da venticinque. E poi? E poi festeggiamo, non con lo champagne che qui siamo rustici, va bene il vinello del […] L'articolo Il gatto entra in campo e si accovaccia sulla linea di porta: partita sospesa | Domeniche...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/31/domeniche-bestiali-gatto-campo-porta-notizie/8616009/"
-    },
-    {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "CALCIO",
-      "titolo": "Dal caso Balogun al piano per vendere i Mondiali: Infantino è il peggiore del 2026. Fa rimpiangere anche Blatter",
-      "riassunto": "Un 2026 orribile per il calcio: la terza eliminazione di fila dell’Italia al Mondiale (31 marzo), le penose vicende federali che hanno portato all’elezione di nonno Galliani (14 dicembre) grazie alla politica e in cima a un intrigo che ha fatto saltare la brevissima stagione di Giovanni Malagò, ma, guardando oltre le nostre miserie calcistiche, […] L'articolo Dal caso Balogun al piano per vendere i Mondiali:...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/31/infantino-scandalo-mondiale-2026-balogun-peggiore-anno/8616430/"
-    },
-    {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "CRONACA",
-      "titolo": "“Pace in tutte le terre”, a Milano la marcia per ricordare chi vive sotto le bombe: “Non abituiamoci alla logica della guerra”",
-      "riassunto": "Iniziare il nuovo anno ricordando chi, nel mondo, continua a vivere sotto le bombe, chi fugge dai conflitti e chi rischia la vita per raggiungere un luogo sicuro. È l’obiettivo della marcia “Pace in tutte le terre”, promossa dalla Comunità di Sant’Egidio per venerdì 1° gennaio a Milano, in occasione della 60ª Giornata mondiale della […] L'articolo “Pace in tutte le terre”, a Milano la marcia per ricordare chi...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/31/marcia-pace-milano-santegigio-notizie/8616457/"
-    },
-    {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "SCUOLA",
-      "titolo": "La scuola non tutela il bimbo dal bullismo e il giudice condanna il ministero dell’Istruzione a risarcire la vittima con 21mila euro",
-      "riassunto": "La scuola non prende le giuste misure contro il bullo che minaccia un bimbo di sette anni e il giudice condanna il ministero a risarcire la vittima con 21.383,15 euro. È quanto accaduto in un istituto dell’hinterland milanese che resta anonimo per proteggere i minori in questione. La cifra, stabilita nella sentenza, è stata determinata […] L'articolo La scuola non tutela il bimbo dal bullismo e il giudice...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/31/la-scuola-non-tutela-il-bimbo-dal-bullismo-e-il-giudice-condanna-il-ministero-dellistruzione-a-risarcire-la-vittima-con-21mila-euro/8616475/"
     },
     {
       "fonte": "Sky TG24",
