@@ -1,92 +1,100 @@
 {
-  "aggiornato": "31/12/2026 02:00",
+  "aggiornato": "31/12/2026 02:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612310210"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612310210"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612310210"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612310210"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612310210"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612310210"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612310210"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612310210"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612310210"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612310210"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612310210"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612310210"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612310210"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612310210"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612310210"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612310210"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612310210"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612310210"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612310210"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612310210"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612310200"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612310210"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+      "riassunto": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "SPORT",
@@ -112,44 +120,36 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html"
     },
     {
-      "fonte": "ANSA",
+      "fonte": "La Repubblica",
       "categoria": "ESTERI",
-      "titolo": "'Trump ha convocato una riunione sull'Iran questa sera'",
-      "riassunto": "Cbs: 'Con i vertici della sicurezza'",
+      "titolo": "Il reportage dall’Avana, le ferite di un popolo che ha perso il suo sorriso: “Bombardano chi ha fame”",
+      "riassunto": "Blackout, prezzi folli ai mercati. E il custode del sito colpito: “C’erano solo pentole”",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/trump-ha-convocato-una-riunione-sulliran-questa-sera_64de19c7-be6b-4f2e-be5a-0cccd6aaec1e.html"
+      "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_avana_attacco_usa_reportage-425837181/"
     },
     {
       "fonte": "La Repubblica",
-      "categoria": "TENNIS",
-      "titolo": "Il jackpot di Musetti, è lui il re d’Arabia: tie-break da 6 milioni di dollari, Djokovic si arrende",
-      "riassunto": "Lorenzo vince al terzo set il Six Kings Slam e conclude al meglio la stagione: “Sono stato un anno sulle montagne russe”",
+      "categoria": "ESTERI",
+      "titolo": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”",
+      "riassunto": "In Florida, il luogo più vicino a Cuba tra disdette dei vacanzieri e il ricordo della crisi dei missili: “Non c’è nessun pericolo”",
       "immagine": "",
-      "link": "https://www.repubblica.it/sport/tennis/2026/12/30/news/musetti_vince_six_kings_slam_battuto_djokovic_6_milioni-425837119/"
+      "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/"
     },
     {
       "fonte": "La Repubblica",
-      "categoria": "TENNIS",
-      "titolo": "Musetti, quanto vale la racchetta d’oro del Six Kings Slam",
-      "riassunto": "Oltre al premio da 6 milioni riservato al tennista trionfatore dell’esibizione, Lorenzo porta a casa 4 chili d’oro lavorati a mano",
+      "categoria": "ESTERI",
+      "titolo": "I castristi sognano i vietcong: imboscate e kalashnikov contro la superpotenza yankee",
+      "riassunto": "L’esercito cubano non è in grado nemmeno di far volare l’aviazione: ci si affida alla difesa del popolo in stile vietnamita",
       "immagine": "",
-      "link": "https://www.repubblica.it/sport/tennis/2026/12/30/news/valore_racchetta_oro_six_kings_slam_musetti-425837081/"
+      "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_attacco_vietnam-425836815/"
     },
     {
       "fonte": "La Repubblica",
       "categoria": "POLITICA",
-      "titolo": "La democrazia incerta, italiani in preda all’ansia e più lontani dallo Stato",
-      "riassunto": "Il laboratorio di studi politici e sociali LaPolis dell’Università di Urbino, con Demos e Avviso Pubblico cura la ricerca sul rapporto fra gli italiani e lo Stato: su 100 cittadini, 70 si dicono insicuri, 55 perduti. E 40 vedono come un pericolo la parte avversa in politica",
+      "titolo": "Quando gli imperi bussavano alle porte dell’Avana",
+      "riassunto": "Da Gorbaciov a Obama, due volte nella storia Urss e Usa sono sbarcati nell’isola: la prima segnò una fine, la seconda sembrò un inizio",
       "immagine": "",
-      "link": "https://www.repubblica.it/politica/2026/12/30/news/democrazia_incerta_italiani_ansia_e_piu_lontani_dallo_stato-425836978/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "CRONACA",
-      "titolo": "Trentenne italiano ucciso dalla polizia a Berlino: “Aveva minacciato gli agenti”",
-      "riassunto": "Il giovane, la cui famiglia vive a Bossico, in provincia di Bergamo, sarebbe stato sottoposto a un trattamento sanitario obbligatorio. Viveva in Germania da due anni",
-      "immagine": "",
-      "link": "https://milano.repubblica.it/cronaca/2026/12/30/news/italiano_32_anni_ucciso_polizia_berlino_bergamo_minacciato_agenti_arma_matteo_schiavi-425836716/"
+      "link": "https://www.repubblica.it/politica/2026/12/31/news/quando_gli_imperi_bussavano_alle_porte_cuba_gorbaciov_obama_castro-425836911/"
     },
     {
       "fonte": "Il Sole 24 Ore",
