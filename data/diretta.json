@@ -1,92 +1,100 @@
 {
-  "aggiornato": "31/12/2026 20:00",
+  "aggiornato": "31/12/2026 20:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612312010"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612312010"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612312010"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612312010"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612312010"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612312010"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612312010"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612312010"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612312010"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612312010"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612312010"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612312010"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612312010"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612312010"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612312010"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612312010"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612312010"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612312010"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612312010"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612312010"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612312000"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612312010"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
+      "riassunto": "Testimoni: 'Mai visto carri armati per le strade da rivoluzione di Fidel Castro nel 1959'",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_271a2393-a0c5-491a-b115-fe235bb383e9.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ECONOMIA",
@@ -110,14 +118,6 @@
       "riassunto": "\"Non esistono parole capaci di lenire un dolore così profondo\"",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/meloni-a-vittime-crans-montana-italia-si-stringe-a-voi-non-siete-soli_55c47815-34b9-4d3c-a8e4-82b7aef2a647.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ECONOMIA",
-      "titolo": "Il sindaco di Kiev a Nardella (Pd), 'non ci dimenticate'",
-      "riassunto": "L'europarlamentare, stanno vivendo l'inverno più drammatico dall'inizio della guerra",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/il-sindaco-di-kiev-a-nardella-pd-non-ci-dimenticate_018f107f-2f18-4ccb-a66c-919c622c83cd.html"
     },
     {
       "fonte": "La Repubblica",
@@ -186,7 +186,7 @@
     {
       "fonte": "La Stampa",
       "categoria": "/LASTAMPA/POLITICA",
-      "titolo": "Ecco cosa succede al Quirinale prima del tradizionale discorso di fine anno di Mattarella",
+      "titolo": "Mattarella, attesa per il discorso del presidente della Repubblica in diretta: ecco cosa succede al Quirinale",
       "riassunto": "Luci, telecamere e tecnici al lavoro al Quirinale per gli ultimi preparativi del tradizionale messaggio di San Silvestro. Per il suo dodicesimo discorso di fine anno, il presidente della Repubblica Sergio Mattarella ha scelto la Galleria dei Busti, al piano nobile del palazzo, recentemente restaurata. Il messaggio del capo dello Stato sarà trasmesso a reti unificate alle 20.30. Secondo le anticipazioni,...",
       "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2026/12/31/194438903-9d14be9e-8856-4fc6-a7ff-a5da600723f2.jpg",
       "link": "https://www.lastampa.it/politica/2026/12/31/video/mattarella_discorso_fine_anno_quirinale_preparativi_galleria_busti-15840202/"
@@ -250,6 +250,14 @@
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
+      "titolo": "Bologna, tensioni durante lo sgombero di un rave party. Oltre 20 poliziotti feriti",
+      "riassunto": "Gli scontri sono avvenuti presso l'area della ex caserma Stamoto. Le forze dell'ordine sono sul posto e le operazioni di sgombero sono destinate a durare diverse ore. Alcuni degli identificati sono stati accompagnati in questura. I reati al vaglio sono invasione di terreni, resistenza a pubblico ufficiale e rifiuto di fornire le proprie generalità",
+      "immagine": "https://tg24.sky.it/assets/images/f4595a95d7c2afd39bd953c9afb9cabe6bd68b89/skytg24/it/cronaca/2026/12/31/sgombero-rave-party-tensioni-bologna/bologna_ansa.jpg",
+      "link": "https://tg24.sky.it/cronaca/2026/12/31/sgombero-rave-party-tensioni-bologna"
+    },
+    {
+      "fonte": "Sky TG24",
+      "categoria": "ESTERI",
       "titolo": "Libano, al via il ritiro di Unifil dopo quasi 50 anni",
       "riassunto": "Dopo quasi 50 anni, la missione Unifil, la forza di pace dell’Onu incaricata di monitorare il confine tra Israele e Libano e contenere le tensioni, si prepara a lasciare il Paese entro la fine del 2027. Il ritiro dei caschi blu rischia di creare un vuoto di sicurezza in un’area ancora instabile, segnata dalla presenza militare israeliana e di Hezbollah",
       "immagine": "https://tg24.sky.it/assets/images/3e0a05392237bdfc0804612d1711c699b6b9a731/skytg24/it/mondo/video/2026/12/31/1150648_1798736441056_thumb_494.0000001_1798738421854.jpg",
@@ -270,14 +278,6 @@
       "riassunto": "La mezzanotte che apre il 2027 è già scattata nelle isole dell'Oceano Pacifico centrale: uno dei primi luoghi a celebrare è stato Kiritimati (isola di Christmas), nella Repubblica di Kiribati. C'è anche qualche città che ha anticipato i fuochi d'artificio, come Sydney, per permettere alle famiglie con bimbi piccoli di non aspettare le 24. Dopo Nuova Zelanda e Australia, si sta festeggiando in Asia. Poi toccherà a...",
       "immagine": "https://tg24.sky.it/assets/images/9e9c24b4348643eebab65efe7430da77b357527e/skytg24/it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto/capodanno_getty2.jpg",
       "link": "https://tg24.sky.it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto"
-    },
-    {
-      "fonte": "Sky TG24",
-      "categoria": "TECH",
-      "titolo": "Morto Andrea Messuti, uno dei registi del day time di Amici",
-      "riassunto": "È morto Andrea Messuti, uno dei registi del day time di Amici, programma per il quale lavorava dal 2009. Lo annuncia la scuola del talento di Maria De Filippi in un post sui social",
-      "immagine": "https://tg24.sky.it/assets/images/f1deac02873767bef9c7cc8240f3e6c633d63ffe/skytg24/it/spettacolo/2026/12/31/andrea-messuti-morto/andrea-messuti-IS-amici.jpg",
-      "link": "https://tg24.sky.it/spettacolo/2026/12/31/andrea-messuti-morto"
     },
     {
       "fonte": "brunorachiele.it",
