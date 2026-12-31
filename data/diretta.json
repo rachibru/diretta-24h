@@ -1,92 +1,100 @@
 {
-  "aggiornato": "31/12/2026 09:00",
+  "aggiornato": "31/12/2026 09:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612310910"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612310910"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612310910"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612310910"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612310910"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612310910"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612310910"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612310910"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612310910"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612310910"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612310910"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612310910"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612310910"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612310910"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612310910"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612310910"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612310910"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612310910"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612310910"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612310910"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612310900"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612310910"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "CRONACA",
+      "titolo": "Uomo trovato morto a Firenze, ipotesi omicidio",
+      "riassunto": "Vittima era in strada, indaga la polizia",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/uomo-trovato-morto-a-firenze-ipotesi-omicidio_eabd0d12-3e96-4af1-b4f6-36f84ef8051e.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -112,12 +120,20 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-lasia-tiene-dopo-i-verbali-fed-bene-i-listini-cinesi_9990adc4-1ce9-435e-9006-67a7f5b4f677.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "NOTIZIE",
-      "titolo": "++ Petrolio in forte rialzo, +4% ++",
-      "riassunto": "Wti a 79,88 dollari al barile, Brent a 87,97",
+      "fonte": "La Repubblica",
+      "categoria": "TENNIS",
+      "titolo": "Riad fa Musetti paperone: la classifica dei tennisti che hanno guadagnato di più nel 2026",
+      "riassunto": "Nessun torneo ha un montepremi più ricco del Six Kings Slam",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/-petrolio-in-forte-rialzo-4-_b5baba3a-108e-4abc-b21a-7f5d751f6f23.html"
+      "link": "https://www.repubblica.it/sport/tennis/2026/12/31/news/classifica_tennisti_guadagni_2026_musetti_riad-425837348/"
+    },
+    {
+      "fonte": "La Repubblica",
+      "categoria": "CRONACA",
+      "titolo": "Crans, l’ultima ferita per le vittime: il memoriale era stato nascosto con teli bianchi",
+      "riassunto": "All’1.27, l’ora della strage, famiglie e sopravvissuti saranno davanti al Constellation, dove a poche ore dalle commemorazioni dell’anniversario era comparsa una recinzione che verrà rimossa dopo le proteste delle famiglie: “Volevano nasconderlo”",
+      "immagine": "",
+      "link": "https://www.repubblica.it/cronaca/2026/12/31/news/crans_l_ultima_ferita_per_le_vittime_il_memoriale_era_stato_nascosto_con_teli_bianchi-425837330/"
     },
     {
       "fonte": "La Repubblica",
@@ -134,22 +150,6 @@
       "riassunto": "Il presidente Usa non ha ancora deciso, ma il Pentagono avrebbe pronte una serie di opzioni. Teheran minaccia il tycoon con un video",
       "immagine": "",
       "link": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "Il reportage dall’Avana, le ferite di un popolo che ha perso il suo sorriso: “Bombardano chi ha fame”",
-      "riassunto": "Blackout, prezzi folli ai mercati. E il custode del sito colpito: “C’erano solo pentole”",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_avana_attacco_usa_reportage-425837181/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "I castristi sognano i vietcong: imboscate e kalashnikov contro la superpotenza yankee",
-      "riassunto": "L’esercito cubano non è in grado nemmeno di far volare l’aviazione: ci si affida alla difesa del popolo in stile vietnamita",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_attacco_vietnam-425836815/"
     },
     {
       "fonte": "Il Sole 24 Ore",
