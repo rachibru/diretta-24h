@@ -1,92 +1,100 @@
 {
-  "aggiornato": "31/12/2026 12:01",
+  "aggiornato": "31/12/2026 12:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202612311210"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202612311210"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202612311210"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202612311210"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202612311210"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202612311210"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202612311210"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202612311210"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202612311210"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202612311210"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202612311210"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202612311210"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202612311210"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202612311210"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202612311210"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202612311210"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202612311210"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202612311210"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202612311210"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202612311210"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612311201"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202612311210"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Per la notte di Capodanno 93.000 poliziotti mobilitati in tutta la Francia",
+      "riassunto": "Nunez: 'il dispositivo delle forze dell'ordine sarà molto reattivo\"",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/per-la-notte-di-capodanno-93.000-poliziotti-mobilitati-in-tutta-la-francia_203dd338-e055-49a7-8415-6aa8c183cbd9.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -112,12 +120,12 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_7fcc061c-ebd7-4d48-96a6-0b23e38e5f4d.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "NOTIZIE",
-      "titolo": "Saldi al via il 2 gennaio, giro d'affari di 6 miliardi",
-      "riassunto": "La Lombardia vale da sola oltre un quinto del mercato nazionale",
+      "fonte": "La Repubblica",
+      "categoria": "CRONACA",
+      "titolo": "Rave party all’ex Stamoto, la polizia sgombera con ruspe e idranti. Scontri, lanci di bombe carta",
+      "riassunto": "Scontri durissimi tra i partecipanti e le forze dell’ordine, un agente ferito",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_27310ae5-efc3-46d6-b1ee-6ca0bb4a8f65.html"
+      "link": "https://bologna.repubblica.it/cronaca/2026/12/31/news/rave_party_ex_caserma_stamoto_bologna_sgombero_polizia-425837776/"
     },
     {
       "fonte": "La Repubblica",
@@ -130,26 +138,18 @@
     {
       "fonte": "La Repubblica",
       "categoria": "ESTERI",
+      "titolo": "Anche Anthropic sotto attacco hacker. Amodei: “Sventato, ma bisogna investire sulla sicurezza”",
+      "riassunto": "Dopo Google, a cui i cyberpirati sono riusciti a sottrarre il codice di due modelli di Gemini4, ancora un attacco a un colosso dell’Ia. L’ad: “Necessaria una legislazione”",
+      "immagine": "",
+      "link": "https://www.repubblica.it/esteri/2026/12/31/news/hacker_ia_anthropic_sotto_attacco_amodei_sicurezza-425837598/"
+    },
+    {
+      "fonte": "La Repubblica",
+      "categoria": "ESTERI",
       "titolo": "Mosca intensifica il reclutamento di soldati stranieri. Oltre 16mila si sono arruolati nel 2026",
       "riassunto": "Molti sono stati ingannati con la promessa di un impiego ben retribuito. Dall’inizio della guerra, secondo le autorità ucraine sono quasi 46mila",
       "immagine": "",
       "link": "https://www.repubblica.it/esteri/2026/12/31/news/mosca_intensifica_reclutamento_soldati_stranieri_16mila_nel_2026-425837536/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "POLITICA",
-      "titolo": "Sondaggi politici, campo largo chiude il 2026 in vantaggio. Centrodestra giù di 6 punti in un anno",
-      "riassunto": "Secondo l’ultima Supermedia Agi/Youtrend, calano FdI, Lega, Forza Italia e Pd, recupera il M5S. Il confronto sulle intenzioni di voto con la fine del 2025",
-      "immagine": "",
-      "link": "https://www.repubblica.it/politica/2026/12/31/news/sondaggi_politici_campo_largo_centrodestra_fdi_pd_lega_forza_italia_m5s-425837496/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "FISCO",
-      "titolo": "Cause con il fisco, ora si possono chiudere pagando solo il 5% ecco come",
-      "riassunto": "La legge di bilancio 2027 permette la definizione agevolata delle cause con l’Agenzia delle entrate, più si è avanti nel giudizio e maggiore lo sconto. I tempi e le domande",
-      "immagine": "",
-      "link": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/31/news/cause_con_il_fisco_ora_si_possono_chiudere_pagando_solo_il_5_ecco_come-425836609/"
     },
     {
       "fonte": "Il Sole 24 Ore",
