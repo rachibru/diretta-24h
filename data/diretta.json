@@ -1,92 +1,100 @@
 {
-  "aggiornato": "01/01/2027 10:30",
+  "aggiornato": "01/01/2027 10:40",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011040"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011040"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011040"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011040"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011040"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011040"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011040"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011040"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011040"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011040"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011040"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011040"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011040"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011040"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011040"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011040"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011040"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011040"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011040"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011040"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011030"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011040"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "NOTIZIE",
+      "titolo": "Un uomo spara contro ristorante etnico e ferisce tre stranieri",
+      "riassunto": "In centro a Catania. Il 65enne si è barricato, sul posto sono presenti negoziatori",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/un-uomo-spara-contro-ristorante-etnico-e-ferisce-tre-stranieri_b8c8c4d7-dbee-484c-a36a-1b860b5d01ad.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -112,12 +120,28 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/kiev-6-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_1fb0f71d-4b43-4678-a920-681a53788ffe.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
-      "riassunto": "'Tutte le opzioni sono sul tavolo', anche l'isola liberata senza armi",
+      "fonte": "La Repubblica",
+      "categoria": "CRONACA",
+      "titolo": "Crans, la lettera delle famiglie italiane: “Non abbiamo avuto la forza di tornare in quei luoghi”",
+      "riassunto": "A scriverla, indirizzandola alle autorità elvetiche nel giorno delle commemorazioni ufficiali, i genitori riuniti nell’associazione Next-Crans Montana: “Chiediamo piena luce sulle responsabilità, la Svizzera si dimostri all’altezza del suo rigore”",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_e35c1252-802e-4727-9553-60af87a5df72.html"
+      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_cerimonia_commemorazione_lettera_famiglie_italiane-425839213/"
+    },
+    {
+      "fonte": "La Repubblica",
+      "categoria": "ECONOMIA",
+      "titolo": "Riparte la guerra commerciale tra Usa e Cina",
+      "riassunto": "Dopo lo stop Usa alle auto cinesi, Pechino annuncia ritorsioni: “Decisione spregevole”. Dazi contro il Canada al 35%",
+      "immagine": "",
+      "link": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/"
+    },
+    {
+      "fonte": "La Repubblica",
+      "categoria": "CRONACA",
+      "titolo": "Il doppio Capodanno di Paola e Chiara, fra Milano e Palermo: \"Siamo atterrate, aspettateci\"",
+      "riassunto": "Le cantanti milanesi si sono esibite prima in piazza Duomo e due ore dopo in Sicilia per la diretta su Rai Uno. E al ritorno la nebbia le ha dirottate su Orio al Serio",
+      "immagine": "",
+      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/paola_chiara_capodanno_milano_palermo_concerto-425839188/"
     },
     {
       "fonte": "La Repubblica",
@@ -126,30 +150,6 @@
       "riassunto": "Il messaggio è stato affidato a un giornalista della tv di stato",
       "immagine": "",
       "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "CRONACA",
-      "titolo": "Botti di Capodanno, a Napoli bambina di 12 anni ferita da proiettile vagante. Ustionata una ragazza",
-      "riassunto": "A Palermo un uomo rischia di perdere quattro dita. In tutto sono stati 845 gli interventi dei vigili del fuoco per gli incendi riconducibili ai festeggiamenti, più dell'anno scorso",
-      "immagine": "",
-      "link": "https://www.repubblica.it/cronaca/2027/01/01/news/botti_di_capodanno_feriti_ustionati_proiettili_napoli_italia_bilancio-425839068/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "CULTURA",
-      "titolo": "Da Velázquez a Miró, le grandi mostre da non perdere in Italia e in Europa nel 2027",
-      "riassunto": "Le grandi dell’arte contemporanea, da Cindy Sherman a Louise Bourgeois. I maestri del passato e le icone del Novecento. Ecco tutti gli appuntamenti da non mancare con la grande arte nel nostro Paese e all’estero",
-      "immagine": "",
-      "link": "https://www.repubblica.it/cultura/2027/01/01/news/mostre_arte_2027_cosa_vedere_in_italia_in_europa-425838336/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "Trump rispolvera una legge anticomunista di 70 anni fa: “Colpire chi cospira con il regime cubano”",
-      "riassunto": "Il presidente Usa si aspetta inoltre che la famiglia Castro “lasci l’isola”. “Tutte le opzioni sono ancora sul tavolo”",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/news/trump_legge_anticomunista_70_anni_fa_cuba-425839008/"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -203,17 +203,17 @@
       "fonte": "La Stampa",
       "categoria": "/LASTAMPA/CRONACA",
       "titolo": "Crans-Montana un anno dopo: veglia dei familiari e campane a lutto all’ora della tragedia",
-      "riassunto": "La cittadina svizzera ha vissuto ieri notte un momento di profonda tristezza. Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
+      "riassunto": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
       "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/095733830-9e17a998-cb12-4220-b6f9-f62386d12fd6.jpg",
       "link": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
     },
     {
       "fonte": "La Stampa",
-      "categoria": "/LASTAMPA/TORINO",
-      "titolo": "Il Colle della Maddalena in fiamme: il Capodanno 2027 rischia di finire in disastro",
-      "riassunto": "Al Colle della Maddalena la festa per il Capodanno 2027 ha rischiato di trasformarsi in disastro per l'incoscienza di chi ha acceso i fuochi troppo vicino a piante e rami ormai secchi. A mezzanotte è divampato un incendio che ha richiesto l'intervento dei vigili del fuoco. Il rogo ha rischiato di propagarsi e devastare l'intera area del colle, inutile il tentativo di qualcuno di utilizzare un estintore per...",
-      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/083559204-2d3890a0-3d25-4345-859a-f279d87cd8f5.jpg",
-      "link": "https://www.lastampa.it/torino/2027/01/01/video/il_colle_della_maddalena_in_fiamme_il_capodanno_2027_rischia_di_finire_in_disastro-15840277/"
+      "categoria": "/LASTAMPA/CRONACA",
+      "titolo": "Botti di Capodanno: 56 feriti in Campania. Una 18enne ustionata, 12enne colpita da un proiettile",
+      "riassunto": "Altri due ricoverati insieme alla giovane dopo che alcuni petardi hanno colpito un cartone pieno di fuochi di artificio",
+      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/074746178-0617c908-e19f-4e54-a7d8-24ea1b1189f7.jpg",
+      "link": "https://www.lastampa.it/cronaca/2027/01/01/news/botti_di_capodanno_bimba_di_12_anni_ferita_da_un_proiettile_a_napoli-15840264/"
     },
     {
       "fonte": "Il Fatto Quotidiano",
