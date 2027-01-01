@@ -1,92 +1,100 @@
 {
-  "aggiornato": "01/01/2027 20:10",
+  "aggiornato": "01/01/2027 20:20",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701012020"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701012020"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701012020"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701012020"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701012020"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701012020"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701012020"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701012020"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701012020"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701012020"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701012020"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701012020"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701012020"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701012020"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701012020"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701012020"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701012020"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701012020"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701012020"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701012020"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701012010"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701012020"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "NOTIZIE",
+      "titolo": "Petardo gli esplode tra le mani, muore 28enne",
+      "riassunto": "La tragedia a Pompei. Il giovane avrebbe fatto brillare il fuoco d'artificio",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/petardo-gli-esplode-tra-le-mani-muore-28enne_35d2aeda-ca8e-433e-b3bc-e72d1316701c.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -110,14 +118,6 @@
       "riassunto": "Declassificata lettera al Capitol, 'l'Avana rafforza legami con avversari Stati Uniti'",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_2bb242a0-0168-4089-bdb3-3f6df45dda2d.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Ufficiale cubano, 'droni nel sito bombardato dagli Usa erano solo a scopo difensivo'",
-      "riassunto": "'Non poteva in alcun modo essere offensiva'",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/ufficiale-cubano-droni-nel-sito-bombardato-dagli-usa-erano-solo_d5fc7a7b-9338-454c-b8a8-630ff68056e1.html"
     },
     {
       "fonte": "La Repubblica",
@@ -218,6 +218,14 @@
     {
       "fonte": "Il Fatto Quotidiano",
       "categoria": "CRONACA",
+      "titolo": "Gli esplode un petardo in mano: morto un 28enne a Pompei",
+      "riassunto": "Fa esplodere un petardo in mano e muore. Tragedia nel giorno di Capodanno, quando nel pomeriggio di oggi, la polizia è intervenuta nel rione Fontanelle a Pompei, per la morte di un giovane di 28 anni, che ha perso la vita dopo l’esplosione di un petardo, appunto. Il 28enne, mentre si trovava nel proprio appezzamento […] L'articolo Gli esplode un petardo in mano: morto un 28enne a Pompei proviene da Il Fatto...",
+      "immagine": "",
+      "link": "https://www.ilfattoquotidiano.it/2027/01/01/petardo-esploso-mano-pompei-notizie/8617525/"
+    },
+    {
+      "fonte": "Il Fatto Quotidiano",
+      "categoria": "CRONACA",
       "titolo": "Cade dal balcone dopo i festeggiamenti per Capodanno: morto 49enne nell’Anconetano",
       "riassunto": "Era tornato in casa dopo i festeggiamenti notturni di Capodanno, poi è morto precipitando dal balcone di casa sua. È successo a Marzocca di Senigallia (Ancona), dove un uomo di 49 anni è deceduto dopo essere caduto da un’altezza di dieci metri. Secondo le prime ricostruzioni, il 49enne era rientrato in casa dopo aver festeggiato […] L'articolo Cade dal balcone dopo i festeggiamenti per Capodanno: morto 49enne...",
       "immagine": "",
@@ -240,44 +248,36 @@
       "link": "https://www.ilfattoquotidiano.it/2027/01/01/morte-diogenes-buzios-pilota-barca-versione-colpa-moglie-tata/8617505/"
     },
     {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "MONDO",
-      "titolo": "Ucraina, il nuovo nemico dei militari sono le minorenni: almeno 40 soldati sedotti e avvelenati. Kiev: “Mandate dai russi”",
-      "riassunto": "L’ultima in ordine di tempo è stata arrestata oggi a Mykolaiv, nel sud del paese. E’ una barista di 19 anni. L’Sbu, il servizio segreto civile che l’ha fermata insieme alla Polizia, la definisce “un’agente della Federazione Russa che aveva ricevuto l’incarico di uccidere con il veleno i soldati ucraini che frequentavano la sua caffetteria”. […] L'articolo Ucraina, il nuovo nemico dei militari sono le minorenni:...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2027/01/01/ucraina-soldati-avvelenati-minorenni-notizie/8617418/"
+      "fonte": "Sky TG24",
+      "categoria": "ESTERI",
+      "titolo": "Prato Nevoso, fiaccolata tricolore dei maestri di sci",
+      "riassunto": "A Prato Nevoso la tradizionale fiaccolata dei maestri di sci e snowboard ha illuminato la conca con una discesa tricolore. Un appuntamento che ha coinvolto il pubblico e celebrato l'inizio del 2027 e la stagione sciistica.",
+      "immagine": "https://tg24.sky.it/assets/images/0d612b1141f15be4d4af967115fd9017862c33c5/skytg24/it/cronaca/video/2027/01/01/1150794_1798823962117_thumb_494.0000001_1798824240299.jpg",
+      "link": "https://tg24.sky.it/cronaca/video/2027/01/01/prato-nevoso-fiaccolata-tricolore-1150794"
     },
     {
       "fonte": "Sky TG24",
-      "categoria": "NOTIZIE",
-      "titolo": "I titoli di Sky TG24 del 1 gennaio, edizione delle 19",
-      "riassunto": "",
-      "immagine": "https://tg24.sky.it/assets/images/407994144937ac292f1c39c1beb2fb4a33143e60/skytg24/it/cronaca/video/2027/01/01/1150801_1798827427018_thumb_494.0000001_1798827613285.jpg",
-      "link": "https://tg24.sky.it/cronaca/video/2027/01/01/i-titoli-di-sky-tg24-del-1-gennaio-edizione-delle-19-1150801"
-    },
-    {
-      "fonte": "Sky TG24",
-      "categoria": "NOTIZIE",
-      "titolo": "Crans Montana, Cassis: \"Cercare errori per non ripeterli\"",
-      "riassunto": "Giornata di commemorazioni a Crans Montana dove anche il presidente della federazione svizzera Ignazio Cassis ha parlato di errori e dell'urgenza di trovare giustizia alla tragedia che ha ucciso 41 persone in anno fa",
-      "immagine": "https://tg24.sky.it/assets/images/7cd89a548b3ad30952dba5de7261e303f66177a2/skytg24/it/mondo/video/2027/01/01/1150800_1798826318744_thumb_494.0000001_1798827408198.jpg",
-      "link": "https://tg24.sky.it/mondo/video/2027/01/01/crans-montana-cassis-cercare-errori-per-non-ripeterli-1150800"
+      "categoria": "POLITICA",
+      "titolo": "Il messaggio di Mattarella e l'anno elettorale",
+      "riassunto": "Il discorso del Presidente della Repubblica e l'anno che verrà. Le parole pronunciate da Mattarella rappresentano un messaggio di fiducia e coraggio ricordando l’anno difficile appena trascorso, ma anche una rotta indicata per affrontare le sfide davanti al Paese. Tra queste quelle di una stagione elettorale che rischia di acuire le divisioni",
+      "immagine": "https://tg24.sky.it/assets/images/0205de8aa817702826ea19f67d5fcd6f5472b92c/skytg24/it/politica/video/2027/01/01/1150787_1798820120069_thumb_494.0000001_1798824104089.jpg",
+      "link": "https://tg24.sky.it/politica/video/2027/01/01/messaggio-mattarella-anno-elettorale-1150787"
     },
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
-      "titolo": "Usa Cuba, L'Avana: \"In sito colpito dagli Usa prodotti droni a scopo difensivo\". LIVE",
-      "riassunto": "Il capitano Lazaro Hernandez Gomez, direttore dell'Impresa industriale militare Granma, situata nel quartiere Casablanca conferma che il raid americano ha centrato un sito di produzione di velivoli automatici per la difesa. L'ex leader Raul Castro rompe il silenzio: \"Andremo avanti e supereremo tutti gli ostacoli\". Trump, intanto, si aspetta che la stessa famiglia Castro lasci Cuba: \"Immagino che se ne andranno\"",
-      "immagine": "https://tg24.sky.it/assets/images/a846df8546da28a7c7a317d32219df6d9ada79ba/skytg24/it/mondo/2027/01/01/usa-cuba-trump-news-diretta/l-avana-cuba-GettyImages-2311752212.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta"
+      "titolo": "Capodanno 2027, presenze record in montagna",
+      "riassunto": "Presenze record in montagna per questo Capodanno. Sulle montagne olimpiche tanta neve e quasi tutto esaurito",
+      "immagine": "https://tg24.sky.it/assets/images/a21d8962f00fd7c43e34ff7e6c7bba45c7b972ae/skytg24/it/cronaca/video/2027/01/01/1150789_1798820547158_thumb_494.0000001_1798824102271.jpg",
+      "link": "https://tg24.sky.it/cronaca/video/2027/01/01/capodanno-2027-presenze-montagna-1150789"
     },
     {
       "fonte": "Sky TG24",
-      "categoria": "SPORT",
-      "titolo": "Ucraina Russia, Kiev: \"Violazione russa della tregua\". Mosca: \"La stiamo rispettando\" LIVE",
-      "riassunto": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Le forze russe hanno spiegato, invece, che continuano a rispettare \"rigorosamente\" il cessate il fuoco di Capodanno e che rimangono nelle posizioni...",
-      "immagine": "https://tg24.sky.it/assets/images/9c3d0e35d53f0da4c49e97af693cbb8d514e1d85/skytg24/it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta/kiev_ansa.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta"
+      "categoria": "ECONOMIA",
+      "titolo": "Dal 1° gennaio stop al gas russo liquefatto in Europa",
+      "riassunto": "Con il nuovo anno, l'Unione Europea ha posto fine ufficialmente alle importazioni di gas naturale liquefatto (Gnl) russo, tappa di un percorso volto a eliminare del tutto la dipendenza dalle forniture di idrocarburi di Mosca, in seguito all'invasione russa dell'Ucraina",
+      "immagine": "https://tg24.sky.it/assets/images/0a73a6e39d67de458bf170e65a140d1812b9ab4b/skytg24/it/economia/video/2027/01/01/1150791_1798821865872_thumb_494.0000001_1798824100278.jpg",
+      "link": "https://tg24.sky.it/economia/video/2027/01/01/stop-gas-russo-liquefatto-europa-1150791"
     },
     {
       "fonte": "brunorachiele.it",
@@ -286,14 +286,6 @@
       "riassunto": "Buongiorno e buon anno da brunorachiele.it . Ecco la rassegna stampa mattutina di venerdì 1 gennaio 2027 con i principali titoli in apertura su politica, economia ed esteri e l'accesso diretto all'edicola digitale completa dei quotidiani oggi in uscita. I temi principali in apertura stamattina ANSA «Trump rialza al 35% i dazi su auto e componentistica dal Canada» Tariffe aumentate rispetto a quelle previste del...",
       "immagine": "https://static.brunorachiele.it/postsettimanali/rassegna_stampa_cover.png",
       "link": "https://www.brunorachiele.it/2027/01/prime-pagine-dei-quotidiani-di-oggi.html"
-    },
-    {
-      "fonte": "brunorachiele.it",
-      "categoria": "2026",
-      "titolo": "Discorso di fine anno di Sergio Mattarella (31 dicembre 2026): testo integrale, video e i passaggi chiave su fiducia, giovani e costituzione",
-      "riassunto": "Il Presidente della Repubblica Sergio Mattarella ha rivolto agli italiani il tradizionale messaggio di fine anno dal Quirinale (31 dicembre 2026): un intervento di 1399 parole (circa 11 minuti ) incentrato soprattutto su fiducia, giovani e costituzione . Di seguito il riassunto in 60 secondi, l’analisi delle parole chiave e il testo integrale. Speciale Quirinale • Sintesi rapida Il discorso di Mattarella in 60...",
-      "immagine": "https://img.youtube.com/vi/eo3Nnk1qKXY/default.jpg",
-      "link": "https://www.brunorachiele.it/2026/12/discorso-di-fine-anno-di-sergio-mattarella-2026-bruno-rachiele.html"
     }
   ]
 }
