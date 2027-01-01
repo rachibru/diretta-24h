@@ -1,92 +1,108 @@
 {
-  "aggiornato": "01/01/2027 17:00",
+  "aggiornato": "01/01/2027 17:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011710"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011710"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011710"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011710"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011710"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011710"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011710"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011710"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011710"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011710"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011710"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011710"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011710"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011710"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011710"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011710"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011710"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011710"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011710"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011710"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011700"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011710"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "POLITICA",
+      "titolo": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
+      "riassunto": "Sui diversi canali tv, share del 72,1%",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_96f5f080-7c13-4742-a476-629f8efa3646.html"
+    },
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Fontana, dal Papa monito a un uso responsabile dell'intelligenza artificiale",
+      "riassunto": "\"La pace resta la nostra più grande speranza per il 2027\"",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/fontana-dal-papa-monito-a-un-uso-responsabile-dellintelligenza-artificiale_8f25057c-4581-4580-824e-1b7a822abc9a.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "NOTIZIE",
@@ -102,22 +118,6 @@
       "riassunto": "'Stiamo gestendo gravi disordini pubblici'",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/procura-stato-israele-uso-granate-stordenti-in-proteste-e-una-risposta-proporzionata_553a71ac-a3bc-4867-8725-001048c75f15.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "In Francia 52mila utenze al buio per la tempesta Eric",
-      "riassunto": "Soprattutto nel nord-ovest del Paese",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/in-francia-52mila-utenze-al-buio-per-la-tempesta-eric_ebcf1fb3-e895-41d8-bda5-ca8a587ad454.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "NOTIZIE",
-      "titolo": "Crans-Montana, presidente Svizzera 'famiglie hanno diritto a giustizia'",
-      "riassunto": "'per i risarcimenti non aspettare i processi'",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/crans-montana-presidente-svizzera-famiglie-hanno-diritto-a-giustizia_25e3ecc5-d659-40a3-8200-12043f4d98c8.html"
     },
     {
       "fonte": "La Repubblica",
@@ -217,6 +217,14 @@
     },
     {
       "fonte": "Il Fatto Quotidiano",
+      "categoria": "TENNIS",
+      "titolo": "“A tutti coloro la cui vita ha preso una svolta nel 2026: mantenete la calma. Ho sentito tutto quest’anno e sono ancora qui”: il messaggio di Monfils",
+      "riassunto": "“A tutti coloro la cui vita ha preso una svolta quest’anno: mantenete la calma. Non vi state spezzando. Vi state rafforzando“. È questo il messaggio che Gael Monfils ha voluto affidare ai social per salutare il 2026, scegliendo parole profonde per raccontare un periodo di grandi cambiamenti personali. Il tennista francese si prepara a voltare […] L'articolo “A tutti coloro la cui vita ha preso una svolta nel...",
+      "immagine": "",
+      "link": "https://www.ilfattoquotidiano.it/2027/01/01/a-tutti-coloro-la-cui-vita-ha-preso-una-svolta-nel-2026-mantenete-la-calma-ho-sentito-tutto-questanno-e-sono-ancora-qui-il-messaggio-di-monfils/8617445/"
+    },
+    {
+      "fonte": "Il Fatto Quotidiano",
       "categoria": "TRENDING NEWS",
       "titolo": "Il K-Pop incontra Dungeons & Dragons: nasce Idols of the Neon Dark, il gioco di ruolo ispirato alla cultura coreana",
       "riassunto": "E se per sconfiggere un mostro servisse una coreografia perfetta, eseguita insieme alla propria crew? Dopo aver conquistato classifiche, piattaforme di streaming e videogames, il K-Pop arriva anche sui tavoli da gioco, con un’ambientazione in cui nessuno vince da solo. Lanciato inizialmente su Kickstarter nella primavera del 2026, Idols of the Neon Dark è un […] L'articolo Il K-Pop incontra Dungeons & Dragons:...",
@@ -240,12 +248,12 @@
       "link": "https://www.ilfattoquotidiano.it/2027/01/01/los-angeles-lakers-vendita-kushner-iger-donald-trump-fratello-genero-cifra-record-spesa/8617411/"
     },
     {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "CRONACA",
-      "titolo": "Crans-Montana, la nonna di Achille Barosi: “Lo sento sempre vicino, ora aspettiamo la giustizia”",
-      "riassunto": "“Io come nonna ce l’ho sempre vicino: io lo sento, mi manda segnali. Non dico che Achille era, ma che Achille è”. Così la nonna di Achille Barosi, una delle due vittime milanesi della strage di Crans-Montana, il rogo nel locale Le Constellation che lo scorso Capodanno provocò la morte di 41 persone e il […] L'articolo Crans-Montana, la nonna di Achille Barosi: “Lo sento sempre vicino, ora aspettiamo la giustizia”...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-nonna-achille-barosi-notizie/8617419/"
+      "fonte": "Sky TG24",
+      "categoria": "NOTIZIE",
+      "titolo": "Nuova strage di migranti in mare, i superstiti salvati da Sea Watch",
+      "riassunto": "",
+      "immagine": "https://tg24.sky.it/assets/images/29a61f3cc5209eb3222ae10a4579fa514f700415/skytg24/it/cronaca/video/2027/01/01/1150727_1798809240981_thumb_494.0000001_1798816228528.jpg",
+      "link": "https://tg24.sky.it/cronaca/video/2027/01/01/nuova-strage-di-migranti-in-mare-i-superstiti-salvati-da-sea-watch-1150727"
     },
     {
       "fonte": "Sky TG24",
@@ -270,14 +278,6 @@
       "riassunto": "\"Andremo avanti e supereremo tutti gli ostacoli\". Con queste parole, l'ex presidente cubano Raul Castro ha rotto il suo silenzio dopo l'attacco militare degli Usa contro le installazioni militari a L'Avana. Il messaggio è stato affidato a un giornalista della tv di stato. Trump, intanto, si aspetta che la stessa famiglia Castro lasci Cuba. \"Immagino che se ne andranno\", ha affermato",
       "immagine": "https://tg24.sky.it/assets/images/30b0a24a80d8d96cc497e07c0af4498784418c08/skytg24/it/mondo/2027/01/01/usa-cuba-trump-news-diretta/castro_ansa.jpg",
       "link": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta"
-    },
-    {
-      "fonte": "Sky TG24",
-      "categoria": "SPORT",
-      "titolo": "Regno Unito, neve e maltempo per la tempesta Eric",
-      "riassunto": "Neve, pioggia e forti raffiche di vento hanno interessato diverse aree del Regno Unito a causa della tempesta Eric. Nel Galles i Brecon Beacons si sono risvegliati imbiancati, mentre il Met Office ha diramato allerte per ghiaccio e neve.",
-      "immagine": "https://tg24.sky.it/assets/images/1fbc1737f244836734fa068167b46718e53ead24/skytg24/it/mondo/video/2027/01/01/1150756_1798815084686_thumb_494.0000001_1798815247833.jpg",
-      "link": "https://tg24.sky.it/mondo/video/2027/01/01/regno-unito-neve-maltempo-tempesta-eric-1150756"
     },
     {
       "fonte": "brunorachiele.it",
