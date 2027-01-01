@@ -1,92 +1,100 @@
 {
-  "aggiornato": "01/01/2027 11:20",
+  "aggiornato": "01/01/2027 11:30",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011130"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011130"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011130"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011130"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011130"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011130"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011130"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011130"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011130"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011130"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011130"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011130"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011130"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011130"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011130"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011130"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011130"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011130"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011130"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011130"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011120"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011130"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "SPORT",
+      "titolo": "Mosca, le forze russe continuano a rispettare rigorosamente la tregua",
+      "riassunto": "'Hanno risposto in modo appropriato a ogni violazione da parte dell'esercito ucraino'",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/mosca-le-forze-russe-continuano-a-rispettare-rigorosamente-la-tregua_67e1a85a-3be7-4ed7-b6a9-450d3974187f.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "POLITICA",
@@ -112,44 +120,12 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_8ada993e-378d-4b63-9b2c-45e7f12759da.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "NOTIZIE",
-      "titolo": "Un uomo spara contro ristorante etnico e ferisce tre stranieri",
-      "riassunto": "In centro a Catania. Il 65enne si è barricato, sul posto sono presenti negoziatori",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/un-uomo-spara-contro-ristorante-etnico-e-ferisce-tre-stranieri_b8c8c4d7-dbee-484c-a36a-1b860b5d01ad.html"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "CRONACA",
-      "titolo": "Crans, la lettera delle famiglie italiane: “Non abbiamo avuto la forza di tornare in quei luoghi”",
-      "riassunto": "A scriverla, indirizzandola alle autorità elvetiche nel giorno delle commemorazioni ufficiali, i genitori riuniti nell’associazione Next-Crans Montana: “Chiediamo piena luce sulle responsabilità, la Svizzera si dimostri all’altezza del suo rigore”",
-      "immagine": "",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_cerimonia_commemorazione_lettera_famiglie_italiane-425839213/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ECONOMIA",
-      "titolo": "Riparte la guerra commerciale, nuovi dazi Usa contro il Canada. E Pechino risponde a Trump",
-      "riassunto": "Dopo lo stop Usa alle auto cinesi, il Paese annuncia ritorsioni: “Decisione spregevole”",
-      "immagine": "",
-      "link": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "CRONACA",
-      "titolo": "Il doppio Capodanno di Paola e Chiara, fra Milano e Palermo: \"Siamo atterrate, aspettateci\"",
-      "riassunto": "Le cantanti milanesi si sono esibite prima in piazza Duomo davanti a 20mila persone e due ore dopo in Sicilia per la diretta su Rai Uno. E al ritorno la nebbia le ha dirottate su Orio al Serio",
-      "immagine": "",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/paola_chiara_capodanno_milano_palermo_concerto-425839188/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "Usa - Cuba, le news. Raúl Castro rompe il silenzio: “Supereremo ogni ostacolo”",
-      "riassunto": "Il messaggio è stato affidato a un giornalista della tv di stato. Trump sulla possibilità di inviare truppe sul territorio cubano: “Tutte le opzioni sono aperte”",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/"
+      "fonte": "Il Sole 24 Ore",
+      "categoria": "ITALIA",
+      "titolo": "Ricambio generazionale, sfida per il 30% delle aziende",
+      "riassunto": "Per il Cnel coinvolto già l’11,8% degli addetti Il CsC: le imprese si organizzano, con l’81,2% che prevede misure per i giovani e il 77,1% per i senior. Istat e Bankitalia: entro il 2040 rischiamo di perdere tre milioni di addetti e cinque milioni di persone in età lavorativa.",
+      "immagine": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/30/Immagini/Ritagli/AdobeStock_235180194-U77024632784CGg-1440x752@IlSole24Ore-Web.jpeg",
+      "link": "https://www.ilsole24ore.com/art/ricambio-generazionale-sfida-il-30percento-aziende-AJo6KF0C"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -176,44 +152,12 @@
       "link": "https://www.ilsole24ore.com/art/mattarella-no-politica-cannoniere-e-un-nuovo-colonialismo-AJ5Kys1C"
     },
     {
-      "fonte": "Il Sole 24 Ore",
-      "categoria": "ITALIA",
-      "titolo": "Mattarella, Capodanno con figli e nipoti al Quirinale",
-      "riassunto": "I primi impegni del 2027",
-      "immagine": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/1062358ca6912ca6190423aa521bfa54-U80630106115fVs-1440x752@IlSole24Ore-Web.jpg",
-      "link": "https://www.ilsole24ore.com/art/mattarella-capodanno-figli-e-nipoti-quirinale-AJpyXt1C"
-    },
-    {
-      "fonte": "La Stampa",
-      "categoria": "/LASTAMPA/CRONACA",
-      "titolo": "Crans-Montana un anno dopo: veglia dei familiari e campane a lutto all’ora della tragedia",
-      "riassunto": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
-      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/110032078-01c068b5-3438-4cf9-952b-096a419c3924.jpg",
-      "link": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
-    },
-    {
-      "fonte": "La Stampa",
-      "categoria": "/LASTAMPA/CRONACA",
-      "titolo": "Crans, lascia il capo dei vigili del fuoco: “Troppo dolore”. Rimossi i teloni davanti al memoriale",
-      "riassunto": "I famigliari delle vittime: “Ma che il Comune abbia messo quella barriera è stata una vergogna”",
-      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2026/12/31/125756073-aceb78fd-e189-40f8-bbb6-e0b6c7a60dc8.jpg",
-      "link": "https://www.lastampa.it/cronaca/2026/12/31/news/crans_montana_memoriale_coperto_familiari_vittime-15840099/"
-    },
-    {
-      "fonte": "La Stampa",
-      "categoria": "/LASTAMPA/ESTERI",
-      "titolo": "Crans-Montana, un anno dopo la strage: campane a lutto e lacrime davanti al Constellation",
-      "riassunto": "Sotto una fitta nevicata, circa 200 persone si sono riunite davanti al Constellation di Crans-Montana per ricordare le 41 vittime dell'incendio di Capodanno del 2026, in cui altre 115 persone rimasero ferite. Le campane delle chiese hanno suonato a lutto a un anno esatto dalla tragedia. Il pianto dei familiari ha rotto il silenzio della veglia, accompagnata dalle note di un pianoforte e di un violino. In...",
-      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/111048045-ef920b6c-f693-4dfa-8ec6-8821eb612640.jpg",
-      "link": "https://www.lastampa.it/esteri/2027/01/01/video/crans-montana-veglia-anniversario-strage-constellation-15840331/"
-    },
-    {
-      "fonte": "La Stampa",
-      "categoria": "/LASTAMPA/ESTERI",
-      "titolo": "A L’Avana parla Raul Castro: “Cuba supererà ogni ostacolo”. Trump: i Castro se ne andranno",
-      "riassunto": "Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa",
-      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/090506514-4c882add-ab8b-48c8-a784-71ce6731267d.jpg",
-      "link": "https://www.lastampa.it/esteri/2027/01/01/news/raul_castro_rompe_il_silenzio_cuba_superera_ogni_ostacolo-15840289/"
+      "fonte": "Il Fatto Quotidiano",
+      "categoria": "TRENDING NEWS",
+      "titolo": "Qual è il giorno più importante del 2027 per ogni segno zodiacale? Dall’incontro con l’anima gemella alla svolta professionale: le previsioni dell’astrologo delle star Kyle Thomas",
+      "riassunto": "Ogni primo gennaio, si sa, è un fiorire di oroscopi e previsioni, manna per chi crede nell’astrologia ma anche per chi ha voglia di dare un’occhiata indolente e scettica, eppure curiosa. Ebbene, prima di riempire l’agenda del 2027 di impegni e appuntamenti, potrebbe essere interessante cerchiare in rosso una data. A suggerire quale, a seconda […] L'articolo Qual è il giorno più importante del 2027 per ogni segno...",
+      "immagine": "",
+      "link": "https://www.ilfattoquotidiano.it/2027/01/01/qual-e-il-giorno-piu-importante-del-2027-per-ogni-segno-zodiacale-dallincontro-con-lanima-gemella-alla-svolta-professionale-le-previsioni-dellastrologo-delle-star-kyle-thomas/8617257/"
     },
     {
       "fonte": "Il Fatto Quotidiano",
@@ -240,44 +184,36 @@
       "link": "https://www.ilfattoquotidiano.it/2027/01/01/botti-capodanno-feriti-napoli-notizie/8617221/"
     },
     {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "STORIE DAL MONDO",
-      "titolo": "“Ho perso il lavoro e non volevo indebitarmi per pagare l’affitto. Da dieci anni vivo in barca a vela, a volte mi sembra una tortura. Di notte guardo l’oceano nero e penso che, se cadessi in mare, per me sarebbe finita”: la storia di Kristin Hanes",
-      "riassunto": "Anno nuovo, vita nuova? In molti avranno fatto questo pensiero, magari accarezzando l’idea di un cambiamento radicale che poi, quasi mai, viene messo in pratica. Uno dei possibili scenari potrebbe essere quello di andare a vivere in barca a vela, conquistando la libertà del mare. Ma la storia di Kristin Hanes fa pensare che non […] L'articolo “Ho perso il lavoro e non volevo indebitarmi per pagare l’affitto. Da...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2027/01/01/ho-perso-il-lavoro-e-non-volevo-indebitarmi-per-pagare-laffitto-da-dieci-anni-vivo-in-barca-a-vela-a-volte-mi-sembra-una-tortura-di-notte-guardo-loceano-nero-la-storia/8617226/"
+      "fonte": "Sky TG24",
+      "categoria": "SPORT",
+      "titolo": "The Debut, recensione del film con Julianne Moore su teatro, ossessioni e libertà",
+      "riassunto": "Una commedia musicale che diventa progressivamente il ritratto irriverente di una donna pronta a stravolgere la propria esistenza pur di sentirsi finalmente protagonista. Jesse Eisenberg dirige Julianne Moore in una storia che alterna comicità, disagio e momenti surreali, mettendo al centro il bisogno di essere riconosciuti. The Debut – La grande occasione arriva nelle sale italiane il 1° gennaio 2027,...",
+      "immagine": "https://tg24.sky.it/assets/images/8993849e8d998103c0871c5e3bfbca800f24b64a/skytg24/it/spettacolo/2026/10/21/the-debut-la-grande-occasione-recensione-film-julianne-moore/moore_hero.png",
+      "link": "https://tg24.sky.it/spettacolo/cinema/2027/01/the-debut-la-grande-occasione-julianne-moore-recensione"
     },
     {
       "fonte": "Sky TG24",
       "categoria": "ECONOMIA",
-      "titolo": "Capodanno 2027, da Sydney a New York: i festeggiamenti per l'inizio del nuovo anno. FOTO",
-      "riassunto": "La mezzanotte che apre il 2027 è già scattata nelle isole dell'Oceano Pacifico centrale: uno dei primi luoghi a celebrare è stato Kiritimati (isola di Christmas), nella Repubblica di Kiribati. C'è anche qualche città che ha anticipato i fuochi d'artificio, come Sydney, per permettere alle famiglie con bimbi piccoli di non aspettare le 24. Dopo Nuova Zelanda e Australia, si sta festeggiando in Asia. Poi toccherà a...",
-      "immagine": "https://tg24.sky.it/assets/images/835f31a5565f6c15d092c8b317b456ed6cfd6ced/skytg24/it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto/festeggiamenti-dubai-capodanno_2027.jpeg",
-      "link": "https://tg24.sky.it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto"
+      "titolo": "Autostrade, dal 1° gennaio 2027 aumento dei pedaggi del 2,1%",
+      "riassunto": "Lo ha segnalato in una nota il Mit, parlando di un \"adeguamento dei pedaggi autostradali contenuto, in linea con l’indice di inflazione programmata per il 2027\"",
+      "immagine": "https://tg24.sky.it/assets/images/4f6f453be22f93373f499101cfa0d2fbb78075e9/skytg24/it/motori/2025/12/30/autostrade-pedaggi-aumenti/autostrade_ansa.JPG",
+      "link": "https://tg24.sky.it/motori/2027/01/01/autostrade-aumento-pedaggi-2027"
     },
     {
       "fonte": "Sky TG24",
-      "categoria": "SPORT",
-      "titolo": "Ucraina Russia, Kiev: 6 morti e 15 feriti in violazioni tregua da parte dei russi. LIVE",
-      "riassunto": "Sono 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Putin ai russi: \"Insieme vinceremo\". Mosca e Kiev hanno effettuato un nuovo scambio di prigionieri, con la liberazione di 350 persone per parte",
-      "immagine": "https://tg24.sky.it/assets/images/9c3d0e35d53f0da4c49e97af693cbb8d514e1d85/skytg24/it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta/kiev_ansa.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta"
+      "categoria": "NOTIZIE",
+      "titolo": "Catania, uomo spara contro ristorante etnico e ferisce tre stranieri",
+      "riassunto": "Un 65enne, con problemi psichiatrici e precedenti penali, la scorsa notte ha prima lanciato una molotov incendiando la sua auto nei pressi della sua abitazione, poi si è barricato nella sua casa, nei pressi di piazza Dante esplodendo quindi dei colpi contro il locale",
+      "immagine": "https://tg24.sky.it/assets/images/6cab042b3f75a132bfb3c3124a8f226a393b3795/skytg24/it/cronaca/2026/08/02/fermo-ragazzo-accoltellato-porto-san-giorgio/carabinieri_ansa.jfif",
+      "link": "https://tg24.sky.it/cronaca/2027/01/01/catania-spari-contro-ristorante-etnico"
     },
     {
       "fonte": "Sky TG24",
-      "categoria": "SPORT",
-      "titolo": "Usa Cuba, Raul Castro rompe il silenzio: \"Supereremo ogni ostacolo\". LIVE",
-      "riassunto": "\"Andremo avanti e supereremo tutti gli ostacoli\". Con queste parole, l'ex presidente cubano Raul Castro ha rotto il suo silenzio dopo l'attacco militare degli Usa contro le installazioni militari a L'Avana. Il messaggio è stato affidato a un giornalista della tv di stato. Trump, intanto, si aspetta che la stessa famiglia Castro lasci Cuba. \"Immagino che se ne andranno\", ha affermato",
-      "immagine": "https://tg24.sky.it/assets/images/30b0a24a80d8d96cc497e07c0af4498784418c08/skytg24/it/mondo/2027/01/01/usa-cuba-trump-news-diretta/castro_ansa.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta"
-    },
-    {
-      "fonte": "Sky TG24",
-      "categoria": "ESTERI",
-      "titolo": "Medio Oriente, 7 membri di una famiglia tra le 14 vittime dei raid israeliani a Gaza. LIVE",
-      "riassunto": "Sale a 14 morti, tra cui 7 membri della stessa famiglia, il bilancio dei bombardamenti e colpi d'arma da fuoco dell'esercito israeliano che da oggi all'alba hanno colpito varie zone della Striscia di Gaza. Su un nuovo, possibile, attacco all'Iran Donald Trump ha confermato: \"Non abbiamo preso alcuna decisione, ancora nessuna decisione\"",
-      "immagine": "https://tg24.sky.it/assets/images/3cf14b42f8ccd8fec82367ae1eed7e432dde793c/skytg24/it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta/gaza3_ansa.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta"
+      "categoria": "CULTURA",
+      "titolo": "Il Malloppo, su Sky Cinema arriva il film con Mago Forest, Max Angioni e Diego Abatantuono",
+      "riassunto": "Un trio di personaggi eccentrici e profondamente umani. Tra pedinamenti, equivoci e situazioni imprevedibili, IL MALLOPPO mescola il ritmo del giallo classico all’energia della commedia all’italiana, in un’indagine che deraglia continuamente e in cui la tensione lascia spesso spazio alla risata. Venerdì 1° gennaio alle 21:15 su Sky Cinema Uno e in streaming su NOW",
+      "immagine": "https://tg24.sky.it/assets/images/9e300387919cd3e2e78eccd78449b5a650f249a8/skytg24/it/spettacolo/cinema/2026/09/02/il-malloppo-film/Webphoto_Il_malloppo_076734_09.jpg",
+      "link": "https://tg24.sky.it/spettacolo/cinema/2027/01/01/il-malloppo-film-sky-cinema"
     },
     {
       "fonte": "brunorachiele.it",
