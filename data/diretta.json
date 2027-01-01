@@ -1,92 +1,100 @@
 {
-  "aggiornato": "01/01/2027 03:50",
+  "aggiornato": "01/01/2027 04:00",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701010400"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701010400"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701010400"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701010400"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701010400"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701010400"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701010400"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701010400"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701010400"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701010400"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701010400"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701010400"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701010400"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701010400"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701010400"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701010400"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701010400"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701010400"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701010400"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701010400"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701010350"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701010400"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
+      "riassunto": "'Tutte le opzioni sono sul tavolo', anche l'isola liberata senza armi",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_e35c1252-802e-4727-9553-60af87a5df72.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -110,14 +118,6 @@
       "riassunto": "Premier di Ottawa: 'Se applicati danneggerebbero l'intero settore nordamericano'",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_20909eb0-5f8c-40e0-affb-326e234f3c9a.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
-      "riassunto": "Tariffe aumentate rispetto a quelle previste del 25%",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_0216eac7-ec5f-4b2a-a4a8-9767866ef67f.html"
     },
     {
       "fonte": "La Repubblica",
