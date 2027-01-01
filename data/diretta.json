@@ -1,92 +1,108 @@
 {
-  "aggiornato": "01/01/2027 17:50",
+  "aggiornato": "01/01/2027 18:00",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011800"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011800"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011800"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011800"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011800"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011800"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011800"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011800"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011800"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011800"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011800"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011800"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011800"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011800"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011800"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011800"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011800"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011800"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011800"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011800"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011750"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011800"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
+      "riassunto": "Declassificata lettera al Capitol, 'l'Avana rafforza legami con avversari Stati Uniti'",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_2bb242a0-0168-4089-bdb3-3f6df45dda2d.html"
+    },
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Ufficiale cubano, 'droni nel sito bombardato dagli Usa erano solo a scopo difensivo'",
+      "riassunto": "'Non poteva in alcun modo essere offensiva'",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/ufficiale-cubano-droni-nel-sito-bombardato-dagli-usa-erano-solo_d5fc7a7b-9338-454c-b8a8-630ff68056e1.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "POLITICA",
@@ -102,22 +118,6 @@
       "riassunto": "\"La pace resta la nostra più grande speranza per il 2027\"",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/fontana-dal-papa-monito-a-un-uso-responsabile-dellintelligenza-artificiale_8f25057c-4581-4580-824e-1b7a822abc9a.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "NOTIZIE",
-      "titolo": "Oggi Cuba celebra il 68mo anniversario della rivoluzione",
-      "riassunto": "A mezzanotte una salva di 21 colpi dalla fortezza del porto dell'Avana",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/oggi-cuba-celebra-il-68mo-anniversario-della-rivoluzione_762fb46d-63e3-4e08-b380-4acba55f6050.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
-      "riassunto": "'Stiamo gestendo gravi disordini pubblici'",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/procura-stato-israele-uso-granate-stordenti-in-proteste-e-una-risposta-proporzionata_553a71ac-a3bc-4867-8725-001048c75f15.html"
     },
     {
       "fonte": "La Repubblica",
@@ -185,6 +185,14 @@
     },
     {
       "fonte": "La Stampa",
+      "categoria": "/LASTAMPA/TORINO",
+      "titolo": "Il concerto mancato dei Tamango, la Questura blocca l’esibizione alla bocciofila occupata",
+      "riassunto": "Lo spettacolo si è svolto comunque con gli altri artisti in programma",
+      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/174143277-5ec14ba2-36a9-4d3e-a111-fcba78e6b499.jpg",
+      "link": "https://www.lastampa.it/torino/2027/01/01/news/concerto_tamango_bocciofila_occupata_michelotti-15840586/"
+    },
+    {
+      "fonte": "La Stampa",
       "categoria": "/LASTAMPA/CRONACA",
       "titolo": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
       "riassunto": "Sea Watch: un gommone ha urtato una piattaforma dismessa, si teme un bilancio più grave",
@@ -206,14 +214,6 @@
       "riassunto": "Il padre di Francesca Nota, tra i feriti nel rogo del locale svizzero: “A mezzanotte ha pianto tanto. Ci siamo riuniti in casa, con altre famiglie di suoi amici e compagni del Virgilio”",
       "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/160908106-bda13583-9729-4495-a607-f8fda3428403.jpg",
       "link": "https://www.lastampa.it/milano/2027/01/01/news/crans_montana_milano_concerto_vittime_testimonianze-15840554/"
-    },
-    {
-      "fonte": "La Stampa",
-      "categoria": "/LASTAMPA/CRONACA",
-      "titolo": "Il presidente Cassis: “Scoprire cos'è successo quella notte”",
-      "riassunto": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
-      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/133421028-5bd2913e-8f47-4082-bdfb-9976ef2644ec.jpg",
-      "link": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
     },
     {
       "fonte": "Il Fatto Quotidiano",
@@ -250,10 +250,10 @@
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
-      "titolo": "Medio Oriente, 7 membri di una famiglia tra le 18 vittime dei raid israeliani a Gaza. LIVE",
-      "riassunto": "Sale a 18 morti, tra cui 7 membri della stessa famiglia, il bilancio dei bombardamenti e colpi d'arma da fuoco dell'esercito israeliano che da oggi all'alba hanno colpito varie zone della Striscia di Gaza. Su un nuovo, possibile, attacco all'Iran Donald Trump ha confermato: \"Non abbiamo preso alcuna decisione, ancora nessuna decisione\"",
-      "immagine": "https://tg24.sky.it/assets/images/e20faeb70dcfb9111f47d2364c926a8450e2514b/skytg24/it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta/gaza.jfif",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta"
+      "titolo": "Usa Cuba, L'Avana: \"In sito colpito dagli Usa prodotti droni a scopo difensivo\". LIVE",
+      "riassunto": "Il capitano Lazaro Hernandez Gomez, direttore dell'Impresa industriale militare Granma, situata nel quartiere Casablanca conferma che il raid americano ha centrato un sito di produzione di velivoli automatici per la difesa. L'ex leader Raul Castro rompe il silenzio: \"Andremo avanti e supereremo tutti gli ostacoli\". Trump, intanto, si aspetta che la stessa famiglia Castro lasci Cuba: \"Immagino che se ne andranno\"",
+      "immagine": "https://tg24.sky.it/assets/images/a846df8546da28a7c7a317d32219df6d9ada79ba/skytg24/it/mondo/2027/01/01/usa-cuba-trump-news-diretta/l-avana-cuba-GettyImages-2311752212.jpg",
+      "link": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta"
     },
     {
       "fonte": "Sky TG24",
@@ -266,10 +266,10 @@
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
-      "titolo": "Usa Cuba, L'Avana: \"In sito colpito dagli Usa prodotti droni a scopo difensivo\". LIVE",
-      "riassunto": "Il capitano Lazaro Hernandez Gomez, direttore dell'Impresa industriale militare Granma, situata nel quartiere Casablanca conferma che il raid americano ha centrato un sito di produzione di velivoli automatici per la difesa. L'ex leader Raul Castro rompe il silenzio: \"Andremo avanti e supereremo tutti gli ostacoli\". Trump, intanto, si aspetta che la stessa famiglia Castro lasci Cuba: \"Immagino che se ne andranno\"",
-      "immagine": "https://tg24.sky.it/assets/images/a846df8546da28a7c7a317d32219df6d9ada79ba/skytg24/it/mondo/2027/01/01/usa-cuba-trump-news-diretta/l-avana-cuba-GettyImages-2311752212.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta"
+      "titolo": "Medio Oriente, 7 membri di una famiglia tra le 18 vittime dei raid israeliani a Gaza. LIVE",
+      "riassunto": "Sale a 18 morti, tra cui 7 membri della stessa famiglia, il bilancio dei bombardamenti e colpi d'arma da fuoco dell'esercito israeliano che da oggi all'alba hanno colpito varie zone della Striscia di Gaza. Su un nuovo, possibile, attacco all'Iran Donald Trump ha confermato: \"Non abbiamo preso alcuna decisione, ancora nessuna decisione\"",
+      "immagine": "https://tg24.sky.it/assets/images/e20faeb70dcfb9111f47d2364c926a8450e2514b/skytg24/it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta/gaza.jfif",
+      "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta"
     },
     {
       "fonte": "Sky TG24",
