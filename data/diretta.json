@@ -1,92 +1,100 @@
 {
-  "aggiornato": "01/01/2027 11:50",
+  "aggiornato": "01/01/2027 12:00",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701011200"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701011200"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701011200"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701011200"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701011200"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701011200"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701011200"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701011200"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701011200"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701011200"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701011200"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701011200"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701011200"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701011200"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701011200"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701011200"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701011200"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701011200"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701011200"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701011200"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011150"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701011200"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ECONOMIA",
+      "titolo": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+      "riassunto": "Mit, rincaro 'contenuto e in linea con l'inflazione programmata'",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_cbced009-c54e-4854-96e4-294dd7ca20c8.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "NOTIZIE",
@@ -110,14 +118,6 @@
       "riassunto": "\"C'è l'illusione che un algoritmo consenta di dominare dinamiche escalatorie\"",
       "immagine": "",
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_0a9ea69f-ba4f-4bd7-9b48-1e4f091c9640.html"
-    },
-    {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Media, 7 membri di una famiglia tra le 14 vittime dei raid israeliani a Gaza",
-      "riassunto": "Attacchi sferrati in diverse zone della Striscia dall'alba di oggi",
-      "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/media-7-membri-di-una-famiglia-tra-le-14-vittime-dei-raid-israeliani-a-gaza_19786bb7-db6c-47d9-8973-80b11e3208a3.html"
     },
     {
       "fonte": "La Repubblica",
@@ -186,10 +186,10 @@
     {
       "fonte": "La Stampa",
       "categoria": "/LASTAMPA/CRONACA",
-      "titolo": "Catania, spara contro un ristorante etnico e ferisce tre persone, poi si toglie la vita",
-      "riassunto": "L’autore della sparatoria sarebbe un 65enne con problemi psichiatrici. I feriti non sono in gravi condizioni. I carabinieri indagano per chiarire il movente dell’aggressione",
-      "immagine": "https://www.lastampastatic.it/cless/lastampa/2021-v1/img/logo-social.png",
-      "link": "https://www.lastampa.it/cronaca/2027/01/01/news/catania-sparatoria-ristorante-etnico-tre-feriti-suicidio-1-gennaio-2027-15840355/"
+      "titolo": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
+      "riassunto": "Sea Watch: un gommone ha urtato una piattaforma dismessa, si teme un bilancio più grave",
+      "immagine": "https://www.gedistatic.it/content/gnn/img/lastampa/2027/01/01/115223693-7ee1f016-f0e6-4146-b0ea-3646f026e2d8.jpg",
+      "link": "https://www.lastampa.it/cronaca/2027/01/01/news/strage_di_migranti_a_capodanno_al_largo_della_tunisia_donne_e_bambini_tra_i_25_morti-15840383/"
     },
     {
       "fonte": "La Stampa",
@@ -218,6 +218,14 @@
     {
       "fonte": "Il Fatto Quotidiano",
       "categoria": "MONDO",
+      "titolo": "Crans-Montana, la cerimonia un anno dopo la strage. Il presidente svizzero Cassis: “Per i risarcimenti non aspettare i processi”",
+      "riassunto": "Dopo una notte di veglia e commozione davanti al luogo della strage di un anno fa, a Grone, in Svizzera è il momento del ricordo ma anche della richiesta di giustizia per il rogo di Capodanno al locale Le Constellation di Crans-Montana, costato la vita a 41 persone, tra cui sei italiani. “Per sostenere le […] L'articolo Crans-Montana, la cerimonia un anno dopo la strage. Il presidente svizzero Cassis: “Per i...",
+      "immagine": "",
+      "link": "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-anniversario-giustizia-notizie/8617256/"
+    },
+    {
+      "fonte": "Il Fatto Quotidiano",
+      "categoria": "MONDO",
       "titolo": "Gaza, anche nel 2027 la strage continua: “Almeno 14 morti dall’alba”",
       "riassunto": "Anche il 2027 si apre all’insegna delle stragi nella Striscia di Gaza. Almeno 14 persone, tra cui 7 membri della stessa famiglia, sono rimaste uccise a seguito di raid e colpi d’arma da fuoco dell’esercito israeliano all’alba di oggi. Nel raid su un’abitazione a est di Gaza City, sono morte 7 persone di una stessa […] L'articolo Gaza, anche nel 2027 la strage continua: “Almeno 14 morti dall’alba” proviene da Il...",
       "immagine": "",
@@ -238,14 +246,6 @@
       "riassunto": "Aveva chiuso il 2025 con una frase indimenticabile (“il diritto internazionale è importante ma fino a un certo punto“), ma anche nel 2026 Antonio Tajani non ha rinunciato ad affermazioni che hanno alimentato critiche e polemiche. Il repertorio del ministro degli Esteri, nell’anno appena concluso, si è arricchito di gaffe e uscite “discutibili”. Non sono […] L'articolo Dal “nazismo di sinistra” al “meglio le donne...",
       "immagine": "",
       "link": "https://www.ilfattoquotidiano.it/2027/01/01/gaffe-tajani-2026-polemiche-notizie/8617230/"
-    },
-    {
-      "fonte": "Il Fatto Quotidiano",
-      "categoria": "TRENDING NEWS",
-      "titolo": "Qual è il giorno più importante del 2027 per ogni segno zodiacale? Dall’incontro con l’anima gemella alla svolta professionale: le previsioni dell’astrologo delle star Kyle Thomas",
-      "riassunto": "Ogni primo gennaio, si sa, è un fiorire di oroscopi e previsioni, manna per chi crede nell’astrologia ma anche per chi ha voglia di dare un’occhiata indolente e scettica, eppure curiosa. Ebbene, prima di riempire l’agenda del 2027 di impegni e appuntamenti, potrebbe essere interessante cerchiare in rosso una data. A suggerire quale, a seconda […] L'articolo Qual è il giorno più importante del 2027 per ogni segno...",
-      "immagine": "",
-      "link": "https://www.ilfattoquotidiano.it/2027/01/01/qual-e-il-giorno-piu-importante-del-2027-per-ogni-segno-zodiacale-dallincontro-con-lanima-gemella-alla-svolta-professionale-oroscopo-dellastrologo-delle-star-kyle-thomas/8617257/"
     },
     {
       "fonte": "Sky TG24",
@@ -274,10 +274,10 @@
     {
       "fonte": "Sky TG24",
       "categoria": "SPORT",
-      "titolo": "Ucraina Russia, Kiev: 6 morti e 15 feriti in violazioni tregua da parte dei russi. LIVE",
-      "riassunto": "Sono 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili uccisi e 15 feriti. Lo ha denunciato lo Stato Maggiore delle Forze armate ucraine. Putin ai russi: \"Insieme vinceremo\". Mosca e Kiev hanno effettuato un nuovo scambio di prigionieri, con la liberazione di 350 persone per parte",
-      "immagine": "https://tg24.sky.it/assets/images/9c3d0e35d53f0da4c49e97af693cbb8d514e1d85/skytg24/it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta/kiev_ansa.jpg",
-      "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta"
+      "titolo": "Usa Cuba, Raul Castro rompe il silenzio: \"Supereremo ogni ostacolo\". LIVE",
+      "riassunto": "\"Andremo avanti e supereremo tutti gli ostacoli\". Con queste parole, l'ex presidente cubano Raul Castro ha rotto il suo silenzio dopo l'attacco militare degli Usa contro le installazioni militari a L'Avana. Il messaggio è stato affidato a un giornalista della tv di stato. Trump, intanto, si aspetta che la stessa famiglia Castro lasci Cuba. \"Immagino che se ne andranno\", ha affermato",
+      "immagine": "https://tg24.sky.it/assets/images/30b0a24a80d8d96cc497e07c0af4498784418c08/skytg24/it/mondo/2027/01/01/usa-cuba-trump-news-diretta/castro_ansa.jpg",
+      "link": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta"
     },
     {
       "fonte": "brunorachiele.it",
