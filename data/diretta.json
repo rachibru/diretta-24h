@@ -1,92 +1,100 @@
 {
-  "aggiornato": "02/01/2027 05:00",
+  "aggiornato": "02/01/2027 05:10",
   "prime_pagine": [
     {
       "testata": "Corriere della Sera",
-      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/corriere-della-sera.webp?v=202701020510"
     },
     {
       "testata": "La Repubblica",
-      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/la-repubblica.webp?v=202701020510"
     },
     {
       "testata": "La Stampa",
-      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/la-stampa.webp?v=202701020510"
     },
     {
       "testata": "Il Sole 24 Ore",
-      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/il-sole-24-ore.webp?v=202701020510"
     },
     {
       "testata": "Il Fatto Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/il-fatto-quotidiano.webp?v=202701020510"
     },
     {
       "testata": "Il Giornale",
-      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/il-giornale.webp?v=202701020510"
     },
     {
       "testata": "Libero Quotidiano",
-      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/libero-quotidiano.webp?v=202701020510"
     },
     {
       "testata": "La Verità",
-      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/la-verita.webp?v=202701020510"
     },
     {
       "testata": "Il Tempo",
-      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/il-tempo.webp?v=202701020510"
     },
     {
       "testata": "Domani",
-      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/domani.webp?v=202701020510"
     },
     {
       "testata": "QN Quotidiano Nazionale",
-      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/qn-quotidiano-nazionale.webp?v=202701020510"
     },
     {
       "testata": "Il Secolo XIX",
-      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/il-secolo-xix.webp?v=202701020510"
     },
     {
       "testata": "Gazzetta del Sud",
-      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/gazzetta-del-sud.webp?v=202701020510"
     },
     {
       "testata": "The New York Times",
-      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/the-new-york-times.webp?v=202701020510"
     },
     {
       "testata": "The Washington Post",
-      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/the-washington-post.webp?v=202701020510"
     },
     {
       "testata": "Financial Times",
-      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/financial-times.webp?v=202701020510"
     },
     {
       "testata": "Le Figaro",
-      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/le-figaro.webp?v=202701020510"
     },
     {
       "testata": "Le Monde",
-      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/le-monde.webp?v=202701020510"
     },
     {
       "testata": "El País",
-      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/el-pais.webp?v=202701020510"
     },
     {
       "testata": "El Mundo",
-      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/el-mundo.webp?v=202701020510"
     },
     {
       "testata": "ABC",
-      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701020500"
+      "url": "https://static.brunorachiele.it/copertine/abc-es.webp?v=202701020510"
     }
   ],
   "notizie": [
+    {
+      "fonte": "ANSA",
+      "categoria": "ESTERI",
+      "titolo": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
+      "riassunto": "Ghalibaf, 'colpi devastanti contro i nemici e i loro alleati'",
+      "immagine": "",
+      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/teheran-liran-e-unito-ci-difenderemo-fino-allultimo-respiro_f658065e-3ef4-400c-88eb-22d37e87e1c6.html"
+    },
     {
       "fonte": "ANSA",
       "categoria": "ESTERI",
@@ -112,12 +120,20 @@
       "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_a68970a5-68e8-4384-b731-fba78b3fc790.html"
     },
     {
-      "fonte": "ANSA",
-      "categoria": "ESTERI",
-      "titolo": "Axios, Usa e Israele hanno lanciato attacco a Iran",
-      "riassunto": "",
+      "fonte": "La Repubblica",
+      "categoria": "ECONOMIA",
+      "titolo": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
+      "riassunto": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
       "immagine": "",
-      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_05e171f2-cdda-4a82-8b81-207db5f79961.html"
+      "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/"
+    },
+    {
+      "fonte": "La Repubblica",
+      "categoria": "MUSICA",
+      "titolo": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”",
+      "riassunto": "Ama gli inizi e insegue il piacere senza sosta, la cosa a cui non rinuncerebbe mai è la fantasia. Il 15 gennaio esce “Notti bianche” il quarto album in studio della cantautrice. Poi il tour. “Mi sento un po’ stronza, un po’ cogliona. E credo proprio che non ci sia niente di male”",
+      "immagine": "",
+      "link": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/"
     },
     {
       "fonte": "La Repubblica",
@@ -134,22 +150,6 @@
       "riassunto": "L’attacco, ordinato dal presidente, arriva alla vigilia dell’insediamento del nuovo Congresso guidato dai democratici, decisi a limitare il raggio d’azione di Trump.",
       "immagine": "",
       "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "La vita blindata di Eisenkot: minacciato dall’estrema destra. In Israele clima da guerra civile",
-      "riassunto": "Anche Golan nel mirino. La polizia scorta i bus guidati da arabi. L’“Intifada di Netanyahu” ricorda l’omicidio Rabin",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2027/01/02/news/gadi_eisenkot_minacce_estrema_destra_netanyahu_israele-425840422/"
-    },
-    {
-      "fonte": "La Repubblica",
-      "categoria": "ESTERI",
-      "titolo": "Cuba, il carretto con l’acqua e i maiali nel cortile: così tirano avanti i Roldán",
-      "riassunto": "",
-      "immagine": "",
-      "link": "https://www.repubblica.it/esteri/2027/01/02/news/cuba_costo_vita_crisi_economica_famiglia_reportage-425840579/"
     },
     {
       "fonte": "Il Sole 24 Ore",
@@ -266,9 +266,9 @@
     {
       "fonte": "Sky TG24",
       "categoria": "ESTERI",
-      "titolo": "Guerra Iran, Usa e Israele lanciano attacco. Trump: \"Colpiremo come mai prima\". DIRETTA",
-      "riassunto": "Esplosioni segnalate in molte città, compresa Mashhad, nel Nord Est del Paese: qui l'obiettivo sarebbe stato Mojtaba Khamenei. Il regime degli ayatollah risponde con lancio di missili \"in direzione del nemico\". Sirene e stato d'emergenza dichiarato in Israele. Trump: \"Teheran non avrà mai un'arma nucleare\"",
-      "immagine": "https://tg24.sky.it/assets/images/7c0df48ea6755b473ac2fde44f0b8e9d6df1b962/skytg24/it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta/GettyImages-2311921509.jpg",
+      "titolo": "Guerra Iran, Usa e Israele attaccano. Axios: ucciso Mojtaba Khamenei. DIRETTA",
+      "riassunto": "Esplosioni segnalate in molte città, compresa Mashhad, nel Nord Est del Paese: qui l'obiettivo sarebbe stato Mojtaba Khamenei che secondo gli israeliani sarebbe stato ucciso. Il regime degli ayatollah risponde con lancio di missili \"in direzione del nemico\". Sirene e stato d'emergenza dichiarato in Israele. Trump: \"Teheran non avrà mai un'arma nucleare\"",
+      "immagine": "https://tg24.sky.it/assets/images/46f3e3cd0354bc2de4f1ec8bd3bd2d653966e7b4/skytg24/it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta/GettyImages-2310973841.jpg",
       "link": "https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta"
     },
     {
